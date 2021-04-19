@@ -1,7 +1,7 @@
 # Barter API v1 Docs
 
  * [GET /app/:app_id/settings/json](/bartervg/barter.vg/wiki/Get-App-Settings-(v1))
- * GET /browse/bundles/json
+ * [GET /browse/bundles/json](/bartervg/barter.vg/wiki/Get-Bundle-Counts-(v1))
  * GET /browse/cards/json
  * GET /browse/dlc/json
  * GET /browse/json
