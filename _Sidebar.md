@@ -1,4 +1,4 @@
-# Barter API V1 Documentation
+# Barter API v1 Documentation
 
  * GET /app/:app_id/settings/json
  * GET /browse/bundles/json
