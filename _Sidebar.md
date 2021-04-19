@@ -28,4 +28,4 @@
 
 # Barter API v2 Docs
 
-*Coming soon*
+ * Planned changes
