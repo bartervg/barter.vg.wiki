@@ -3,7 +3,7 @@
 ## Request
 > **Host**: `barter.vg` or `bartervg.com`
 > 
-> **Path**: `GET /browse/bundles/json`
+> **Path**: `/browse/bundles/json`
 
 ## Response
 > | **Name** | **Type** | **Description** |
