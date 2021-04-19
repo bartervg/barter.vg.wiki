@@ -1,4 +1,4 @@
-# Barter API v1 Documentation
+# Barter API v1 Docs
 
  * [GET /app/:app_id/settings/json](https://github.com/bartervg/barter.vg/wiki/Get-App-Settings-(v1))
  * GET /browse/bundles/json
