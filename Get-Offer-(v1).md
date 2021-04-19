@@ -8,7 +8,8 @@
 > **Variables**:
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | :app_id | integer | The app ID of the third party application |
+> | :user_id | string | The hex ID of the barter.vg user |
+> | :offer_id | number | The ID of the barter.vg offer |
 
 ## Response
 > | **Name** | **Type** | **Description** |
