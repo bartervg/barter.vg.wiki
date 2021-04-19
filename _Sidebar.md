@@ -1,6 +1,6 @@
 # Barter API v1 Docs
 
- * [GET /app/:app_id/settings/json](https://github.com/bartervg/barter.vg/wiki/Get-App-Settings-(v1))
+ * [GET /app/:app_id/settings/json](/bartervg/barter.vg/wiki/Get-App-Settings-(v1))
  * GET /browse/bundles/json
  * GET /browse/cards/json
  * GET /browse/dlc/json
@@ -20,6 +20,7 @@
  * GET /u/:user_id/json
  * GET /u/:user_id/l/json
  * GET /u/:user_id/o/json
+ * [GET /u/:user_id/o/:offer_id/json](/bartervg/barter.vg/wiki/Get-Offer-(v1))
  * GET /u/:user_id/t/f/:user_id/json
  * GET /u/:user_id/t/json
  * GET /u/:user_id/w/json
