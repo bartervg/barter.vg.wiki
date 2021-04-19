@@ -16,7 +16,7 @@
 | **Name** | **Type** | **Description** |
 |:---|:---|:---|
 | error | string | An error message |
-| :steamid | boolean | Key `:steamid` can be any steamid64 of a barter.vg user. The value determines if user is opted into automated offers |
+| :steamid | boolean | Key `:steamid` can be any steamid64 of a barter.vg user and the value determines if user is opted into automated offers |
 
 
 ## Example
