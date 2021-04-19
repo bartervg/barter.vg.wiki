@@ -20,7 +20,7 @@
 
 
 ## Example
-```php
+```
 GET https://barter.vg/app/0/settings/json
 ```
 ```json
