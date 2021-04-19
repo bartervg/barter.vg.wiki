@@ -5,7 +5,7 @@
 > 
 > **Path**: `GET /browse/bundles/json`
 
-> ## Response
+## Response
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
 > | :sku | object | Key `:sku` is a steam appid or subid and the value is an object |
