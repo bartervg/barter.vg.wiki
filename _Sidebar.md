@@ -29,4 +29,4 @@
 
 # Barter API v2 Docs
 
- * Planned changes
+ * [Planned changes](/bartervg/barter.vg/wiki/Planned-changes)
