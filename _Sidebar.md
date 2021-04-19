@@ -26,6 +26,6 @@
  * GET /u/json
  * POST /u/:user_id/o/json
 
-# Barter API v2 Documentation
+# Barter API v2 Docs
 
- * Planned changes
+*Coming soon*
