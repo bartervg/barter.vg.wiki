@@ -12,8 +12,8 @@
  * GET /browse/tag/:tag_id/json
  * GET /bundle/:bundle_id/json
  * GET /bundles/json
- * [GET /giveaways/json](https://github.com/bartervg/barter.vg/wiki/Get-Giveaways-(1))
- * GET /i/:item_id/json
+ * [GET /giveaways/json](/bartervg/barter.vg/wiki/Get-Giveaways-(v1))
+ * [GET /i/:item_id/json](/bartervg/barter.vg/wiki/Get-Item-(v1))
  * GET /i/:item_id/json2
  * GET /steam/:steamid/json
  * GET /steam/app/:steam_appid/json
