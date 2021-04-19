@@ -9,7 +9,7 @@
 **Variables**:
 | **Name** | **Type** | **Description** |
 |:---|:---|:---|
-| :app_id | integer | The app ID of the third party application |
+| :app_id | number | The app ID of the third party application |
 
 
 ## Response
