@@ -10,7 +10,7 @@
 | **Name** | **Type** | **Description** |
 |:---|:---|:---|
 | :steam_appid | object | Key `:steam_appid` is a steam appid and the value is an object |
-| :steam_appid.bundles | number | The amount of bundles this steam app has been in `TODO: What kind of bundles are counted?` |
+| :steam_appid.bundles | number | The amount of bundles this steam app has been in<br /> `TODO: What kind of bundles are counted?` |
 | :steam_appid.bundles_packages | number | `TODO` |
 | :steam_appid.bundles_notcounted | number | `TODO` |
 
