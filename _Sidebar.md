@@ -1,6 +1,6 @@
 # Barter API
  * [Getting started](/bartervg/barter.vg/wiki/Getting-started)
- * ID List
+ * [ID List](/bartervg/barter.vg/wiki/ID-List)
 
 # Barter API v1 Docs
 
