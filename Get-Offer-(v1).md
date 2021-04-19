@@ -18,7 +18,7 @@
 | error | string | An error message |
 "quantity" the quantity set in the offer, i.e. offering 1 of this  
 "tradable_quantity" the quantity of tradables, I have one of this
-...
+`TODO: Add the rest...`
 
 
 ## Example
