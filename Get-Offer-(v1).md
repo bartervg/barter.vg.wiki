@@ -1,25 +1,22 @@
 # GET /u/:user_id/o/:offer_id/json
 
 ## Request
-
-**Host**: `barter.vg` or `bartervg.com`
-
-**Path**: `/u/:user_id/o/:offer_id/json`
-
-**Variables**:
-| **Name** | **Type** | **Description** |
-|:---|:---|:---|
-| :app_id | integer | The app ID of the third party application |
-
+> **Host**: `barter.vg` or `bartervg.com`
+> 
+> **Path**: `/u/:user_id/o/:offer_id/json`
+> 
+> **Variables**:
+> | **Name** | **Type** | **Description** |
+> |:---|:---|:---|
+> | :app_id | integer | The app ID of the third party application |
 
 ## Response
-| **Name** | **Type** | **Description** |
-|:---|:---|:---|
-| error | string | An error message |
-"quantity" the quantity set in the offer, i.e. offering 1 of this  
-"tradable_quantity" the quantity of tradables, I have one of this
-`TODO: Add the rest...`
-
+> | **Name** | **Type** | **Description** |
+> |:---|:---|:---|
+> | error | string | An error message |
+> "quantity" the quantity set in the offer, i.e. offering 1 of this  
+> "tradable_quantity" the quantity of tradables, I have one of this
+> `TODO: Add the rest...`
 
 ## Example
 ```
