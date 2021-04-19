@@ -1,5 +1,5 @@
 # Barter API
- * Getting started
+ * [Getting started](/bartervg/barter.vg/wiki/Getting-started)
  * ID List
 
 # Barter API v1 Docs
