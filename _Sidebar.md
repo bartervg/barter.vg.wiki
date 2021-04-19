@@ -11,6 +11,7 @@
  * GET /giveaways/json
  * GET /i/:item_id/json
  * GET /i/:item_id/json2
+ * GET /steam/:steamid/json
  * GET /steam/app/:steam_appid/json
  * GET /steam/sub/:steam_subid/json
  * GET /u/:user_id/b/json
