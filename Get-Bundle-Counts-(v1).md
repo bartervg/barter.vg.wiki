@@ -9,9 +9,9 @@
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
 > | `:sku` | object | Key `:sku` is a steam appid or subid and the value is an object |
-> | `:sku.bundles` | number | The amount of bundles this steam app has been in<br /> `TODO: What kind of bundles are counted?` |
-> | `:sku.bundles_packages` | number | `TODO` |
-> | `:sku.bundles_notcounted` | number | `TODO` |
+> | `:sku.bundles` | number | The amount of bundles this steam app has been in<br /> `TODO: What kind of bundles are counted? Not special, not subscriptions, not tracking` |
+> | `:sku.bundles_packages` | number | the number of times this game was included in a bundle as a Steam package |
+> | `:sku.bundles_notcounted` | number | The number of times it was included in a bundle, but not counted, typically due to high price |
 
 
 ## Example
