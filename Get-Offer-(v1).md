@@ -8,13 +8,13 @@
 > **Variables**:
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | :user_id | string | The hex ID of the barter.vg user |
-> | :offer_id | number | The ID of the barter.vg offer |
+> | `:user_id` | string | The hex ID of the barter.vg user |
+> | `:offer_id` | number | The ID of the barter.vg offer |
 
 ## Response
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | error | string | An error message |
+> | `error` | string | An error message |
 > "quantity" the quantity set in the offer, i.e. offering 1 of this  
 > "tradable_quantity" the quantity of tradables, I have one of this
 > `TODO: Add the rest...`
