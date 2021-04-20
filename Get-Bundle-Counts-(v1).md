@@ -8,10 +8,10 @@
 ## Response
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | :sku | object | Key `:sku` is a steam appid or subid and the value is an object |
-> | :sku.bundles | number | The amount of bundles this steam app has been in<br /> `TODO: What kind of bundles are counted?` |
-> | :sku.bundles_packages | number | `TODO` |
-> | :sku.bundles_notcounted | number | `TODO` |
+> | `:sku` | object | Key `:sku` is a steam appid or subid and the value is an object |
+> | `:sku.bundles` | number | The amount of bundles this steam app has been in<br /> `TODO: What kind of bundles are counted?` |
+> | `:sku.bundles_packages` | number | `TODO` |
+> | `:sku.bundles_notcounted` | number | `TODO` |
 
 
 ## Example
