@@ -29,7 +29,7 @@
  * GET /u/:user_id/t/f/:user_id/json
  * GET /u/:user_id/t/json
  * GET /u/:user_id/w/json
- * GET /u/json
+ * [GET /u/json](https://github.com/bartervg/barter.vg/wiki/GET--u-json)
  * POST /u/:user_id/o/json
 
 # Barter API v2 Docs
