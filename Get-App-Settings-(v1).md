@@ -8,13 +8,13 @@
 > **Variables**:
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | :app_id | number | The app ID of the third party application |
+> | `:app_id` | number | The app ID of the third party application |
 
 ## Response
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | error | string | An error message |
-> | :steamid | boolean | Key `:steamid` can be any steamid64 of a barter.vg user and the value determines if user is opted into automated offers |
+> | `error` | string | An error message |
+> | `:steamid` | boolean | Key `:steamid` can be any steamid64 of a barter.vg user and the value determines if user is opted into automated offers |
 
 ## Example
 ```
