@@ -8,116 +8,116 @@
 > **Variables**:
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | :item_id | number | The ID of the barter.vg item (e.g. game or DLC) |
+> | `:item_id` | number | The ID of the barter.vg item (e.g. game or DLC) |
 
 ## Response
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | id | number | The ID of the barter.vg item (e.g. game or DLC) |
-> | redirect | `TODO` | `TODO` |
-> | source_id | number | The [source ID](https://github.com/bartervg/barter.vg/wiki/ID-List#source) |
-> | source_name | string | The [source value/name](https://github.com/bartervg/barter.vg/wiki/ID-List#source) |
-> | source_profile | string | The URL of the source page<br />`TODO: Is it always a URL?` |
-> | sku | number | The internal ID used by the source (e.g. appid for Steam) |
-> | title | string | The main title of the barter.vg item |
-> | title_locked | number | `TODO` |
-> | title_formatted | string | The formatted title of the barter.vg item |
-> | title_alt | string | The alternative title of the barter.vg item |
-> | title_alt_locked | number | `TODO` |
-> | title_extra | string | The additional title of the barter.vg item, if any |
-> | item_type | string | The type of the barter.vg item (e.g. `Game`) |
-> | item_type_locked | number | `TODO` |
-> | is_tradable | number | `TODO` |
-> | sync_with_store | number | `TODO` |
-> | bundles_available | number | `TODO` |
-> | bundles_packages | number | `TODO` |
-> | bundles_rebundled | number | `TODO` |
-> | bundles_notcounted | number | `TODO` |
-> | bundles_all | number | `TODO` |
-> | giveaway_count | number | `TODO` |
-> | steamgifts_cv | number | `TODO` |
-> | tradable | number | `TODO` |
-> | wishlist | number | `TODO` |
-> | library | number | `TODO` |
-> | blacklist | number | `TODO` |
-> | revoked | number | `TODO` |
-> | updated | number | `TODO` |
-> | base_item_id | number | `TODO` |
-> | release_date | number | `TODO` |
-> | year | number | `TODO` |
-> | month | number | `TODO` |
-> | day | number | `TODO` |
-> | is_free | number | `TODO` |
-> | price | number | `TODO` |
-> | price_high | number | `TODO` |
-> | price_low | number | `TODO` |
-> | price_euro | number | `TODO` |
-> | price_euro_high | number | `TODO` |
-> | price_euro_low | number | `TODO` |
-> | price_ruble | number | `TODO` |
-> | price_ruble_high | number | `TODO` |
-> | price_ruble_low | number | `TODO` |
-> | price_yuan | number | `TODO` |
-> | price_yuan_high | number | `TODO` |
-> | price_yuan_low | number | `TODO` |
-> | price_updated | number | `TODO` |
-> | owners | number | `TODO` |
-> | owners_min | number | `TODO` |
-> | owners_max | number | `TODO` |
-> | owners_variance | number | `TODO` |
-> | players | number | `TODO` |
-> | players_variance | number | `TODO` |
-> | recent_players | number | `TODO` |
-> | recent_players_variance | number | `TODO` |
-> | score_rank | number | `TODO` |
-> | player_count | number | `TODO` |
-> | player_count_daily | number | `TODO` |
-> | player_count_weekly | number | `TODO` |
-> | player_count_monthly | number | `TODO` |
-> | player_count_hidden | number | `TODO` |
-> | user_reviews_positive | number | `TODO` |
-> | user_reviews_total | number | `TODO` |
-> | user_reviews_all | number | `TODO` |
-> | win | number | `TODO` |
-> | windows | number | `TODO` |
-> | mac | number | `TODO` |
-> | linux | number | `TODO` |
-> | achievements | number | `TODO` |
-> | achievements_counted | number | `TODO` |
-> | achievements_distinct | number | `TODO` |
-> | achievements_min | number | `TODO` |
-> | achievements_max | number | `TODO` |
-> | achievements_updated | number | `TODO` |
-> | achievements_broken | object | `TODO` |
-> | achievements_broken_updated | number | `TODO` |
-> | cards | number | `TODO` |
-> | cards_marketable | number | `TODO` |
-> | page_status | string | `TODO` |
-> | image_status | number | `TODO` |
-> | trailer | number | `TODO` |
-> | sites | object | `TODO` |
-> | sites.:index | object | `TODO` |
-> | sites.:index.url | string | `TODO` |
-> | sites.:index.status | number | `TODO` |
-> | steamgifts_cv_points | number | `TODO` |
-> | credits | object | `TODO` |
-> | credits.:index | object | `TODO` |
-> | credits.:index.name | string | `TODO` |
-> | credits.:index.id | string | `TODO` |
-> | credits.:index.role | string | `TODO` |
-> | genres | object | `TODO` |
-> | genres.:genre_id | object | Key `:genre_id` is the [genre ID](https://github.com/bartervg/barter.vg/wiki/ID-List#genre) |
-> | genres.:genre_id.name | string | The [genre value/name](https://github.com/bartervg/barter.vg/wiki/ID-List#genre) |
-> | genres.:genre_id.warn | string | `TODO` |
-> | genres.:genre_id.description | string | `TODO` |
-> | genres.:genre_id.id | number | The [genre ID](https://github.com/bartervg/barter.vg/wiki/ID-List#genre) |
-> | genres.:genre_id.row_id | number | `TODO` |
-> | genres.:genre_id.ordering | number | `TODO` |
-> | itad | object | `TODO` |
-> | itad.override | string | The slug used by [IsThereAnyDeal](https://isthereanydeal.com/) |
-> | itad.type | number | `TODO` |
-> | itad.modified | number | [Unix time number](https://en.wikipedia.org/wiki/Unix_time) of last modification<br />`TODO: Of what exactly?`  |
-> | collections | object | `TODO` |
+> | `id` | number | The ID of the barter.vg item (e.g. game or DLC) |
+> | `redirect` | `TODO` | `TODO` |
+> | `source_id` | number | The [source ID](https://github.com/bartervg/barter.vg/wiki/ID-List#source) |
+> | `source_name` | string | The [source value/name](https://github.com/bartervg/barter.vg/wiki/ID-List#source) |
+> | `source_profile` | string | The URL of the source page<br />`TODO: Is it always a URL?` |
+> | `sku` | number | The internal ID used by the source (e.g. appid for Steam) |
+> | `title` | string | The main title of the barter.vg item |
+> | `title_locked` | number | `TODO` |
+> | `title_formatted` | string | The formatted title of the barter.vg item |
+> | `title_alt` | string | The alternative title of the barter.vg item |
+> | `title_alt_locked` | number | `TODO` |
+> | `title_extra` | string | The additional title of the barter.vg item, if any |
+> | `item_type` | string | The type of the barter.vg item (e.g. `Game`) |
+> | `item_type_locked` | number | `TODO` |
+> | `is_tradable` | number | `TODO` |
+> | `sync_with_store` | number | `TODO` |
+> | `bundles_available` | number | `TODO` |
+> | `bundles_packages` | number | `TODO` |
+> | `bundles_rebundled` | number | `TODO` |
+> | `bundles_notcounted` | number | `TODO` |
+> | `bundles_all` | number | `TODO` |
+> | `giveaway_count` | number | `TODO` |
+> | `steamgifts_cv` | number | `TODO` |
+> | `tradable` | number | `TODO` |
+> | `wishlist` | number | `TODO` |
+> | `library` | number | `TODO` |
+> | `blacklist` | number | `TODO` |
+> | `revoked` | number | `TODO` |
+> | `updated` | number | `TODO` |
+> | `base_item_id` | number | `TODO` |
+> | `release_date` | number | `TODO` |
+> | `year` | number | `TODO` |
+> | `month` | number | `TODO` |
+> | `day` | number | `TODO` |
+> | `is_free` | number | `TODO` |
+> | `price` | number | `TODO` |
+> | `price_high` | number | `TODO` |
+> | `price_low` | number | `TODO` |
+> | `price_euro` | number | `TODO` |
+> | `price_euro_high` | number | `TODO` |
+> | `price_euro_low` | number | `TODO` |
+> | `price_ruble` | number | `TODO` |
+> | `price_ruble_high` | number | `TODO` |
+> | `price_ruble_low` | number | `TODO` |
+> | `price_yuan` | number | `TODO` |
+> | `price_yuan_high` | number | `TODO` |
+> | `price_yuan_low` | number | `TODO` |
+> | `price_updated` | number | `TODO` |
+> | `owners` | number | `TODO` |
+> | `owners_min` | number | `TODO` |
+> | `owners_max` | number | `TODO` |
+> | `owners_variance` | number | `TODO` |
+> | `players` | number | `TODO` |
+> | `players_variance` | number | `TODO` |
+> | `recent_players` | number | `TODO` |
+> | `recent_players_variance` | number | `TODO` |
+> | `score_rank` | number | `TODO` |
+> | `player_count` | number | `TODO` |
+> | `player_count_daily` | number | `TODO` |
+> | `player_count_weekly` | number | `TODO` |
+> | `player_count_monthly` | number | `TODO` |
+> | `player_count_hidden` | number | `TODO` |
+> | `user_reviews_positive` | number | `TODO` |
+> | `user_reviews_total` | number | `TODO` |
+> | `user_reviews_all` | number | `TODO` |
+> | `win` | number | `TODO` |
+> | `windows` | number | `TODO` |
+> | `mac` | number | `TODO` |
+> | `linux` | number | `TODO` |
+> | `achievements` | number | `TODO` |
+> | `achievements_counted` | number | `TODO` |
+> | `achievements_distinct` | number | `TODO` |
+> | `achievements_min` | number | `TODO` |
+> | `achievements_max` | number | `TODO` |
+> | `achievements_updated` | number | `TODO` |
+> | `achievements_broken` | object | `TODO` |
+> | `achievements_broken_updated` | number | `TODO` |
+> | `cards` | number | `TODO` |
+> | `cards_marketable` | number | `TODO` |
+> | `page_status` | string | `TODO` |
+> | `image_status` | number | `TODO` |
+> | `trailer` | number | `TODO` |
+> | `sites` | object | `TODO` |
+> | `sites.:index` | object | `TODO` |
+> | `sites.:index.url` | string | `TODO` |
+> | `sites.:index.status` | number | `TODO` |
+> | `steamgifts_cv_points` | number | `TODO` |
+> | `credits` | object | `TODO` |
+> | `credits.:index` | object | `TODO` |
+> | `credits.:index.name` | string | `TODO` |
+> | `credits.:index.id` | string | `TODO` |
+> | `credits.:index.role` | string | `TODO` |
+> | `genres` | object | `TODO` |
+> | `genres.:genre_id` | object | Key `:genre_id` is the [genre ID](https://github.com/bartervg/barter.vg/wiki/ID-List#genre) |
+> | `genres.:genre_id.name` | string | The [genre value/name](https://github.com/bartervg/barter.vg/wiki/ID-List#genre) |
+> | `genres.:genre_id.warn` | string | `TODO` |
+> | `genres.:genre_id.description` | string | `TODO` |
+> | `genres.:genre_id.id` | number | The [genre ID](https://github.com/bartervg/barter.vg/wiki/ID-List#genre) |
+> | `genres.:genre_id.row_id` | number | `TODO` |
+> | `genres.:genre_id.ordering` | number | `TODO` |
+> | `itad` | object | `TODO` |
+> | `itad.override` | string | The slug used by [IsThereAnyDeal](https://isthereanydeal.com/) |
+> | `itad.type` | number | `TODO` |
+> | `itad.modified` | number | [Unix time number](https://en.wikipedia.org/wiki/Unix_time) of last modification<br />`TODO: Of what exactly?`  |
+> | `collections` | object | `TODO` |
 
 ## Example
 ```
