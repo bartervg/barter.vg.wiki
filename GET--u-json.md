@@ -8,7 +8,7 @@
 ## Response
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `:redirect` | number | TODO (normally 0, but for some users it should be the barter id of the user it redirects to?) |
+> | `:redirect` | number | 0 = the profile has not been merged with another profile, >0 the profile is merged this profile ID  (91 redirected profiles, from an earlier time when profiles were added by Steam URL and not SteamID64)  |
 > | `:steam_persona` | number | The Steam name of the user; if the profile is not claimed, the value will be `"unclaimed profile {barter_hexid}" ` |
 > | `:steam_id` | number | The ID64 of the Steam user |
 > | `:steam_id_string` | number |  The ID64 of the Steam user as a string |
