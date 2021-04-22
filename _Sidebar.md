@@ -15,9 +15,9 @@
  * [GET /giveaways/json](/bartervg/barter.vg/wiki/Get-Giveaways-(v1))
  * [GET /i/:item_id/json](/bartervg/barter.vg/wiki/Get-Item-(v1))
  * GET /i/:item_id/json2
- * GET /steam/:steamid/json
- * GET [/steam/app/:steam_appid/json](/bartervg/barter.vg/wiki/Get-Steam-App-(v1))
- * GET [/steam/sub/:steam_subid/json](/bartervg/barter.vg/wiki/Get-Steam-Sub-(v1))
+ * [GET /steam/:steamid/json](/bartervg/barter.vg/wiki/Get-Steam-User-(v1))
+ * [GET /steam/app/:steam_appid/json](/bartervg/barter.vg/wiki/Get-Steam-App-(v1))
+ * [GET /steam/sub/:steam_subid/json](/bartervg/barter.vg/wiki/Get-Steam-Sub-(v1))
  * GET /u/:user_id/b/json
  * GET /u/:user_id/c/json
  * GET /u/:user_id/d/json
