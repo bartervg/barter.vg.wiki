@@ -3,7 +3,7 @@
 ## Request
 > **Host**: `barter.vg` or `bartervg.com`
 > 
-> **Path**: `/steam/sub/:steamid/json`
+> **Path**: `/steam/:steamid/json`
 > 
 > **Variables**:
 > | **Name** | **Type** | **Description** |
