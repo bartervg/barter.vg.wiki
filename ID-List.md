@@ -1,6 +1,480 @@
 # Genre
 > | **ID** | **Value** |
 > |:---|:---|
+> | 0 | [ tags ] |
+> | 52 | Action |
+> | 53 | Adventure |
+> | 54 | Casual |
+> | 55 | Indie |
+> | 56 | Racing |
+> | 57 | RPG |
+> | 58 | Simulation |
+> | 59 | Sports |
+> | 60 | Strategy |
+> | 61 | Photo Editing |
+> | 62 | Utilities |
+> | 63 | Web Publishing |
+> | 77 | Lemmings |
+> | 80 | Puzzle |
+> | 81 | Tower Defense |
+> | 82 | Sci-fi |
+> | 83 | RTS |
+> | 84 | Singleplayer |
+> | 85 | Comedy |
+> | 86 | Action RPG |
+> | 87 | Parody |
+> | 88 | Hack and Slash |
+> | 89 | Local Co-Op |
+> | 90 | FPS |
+> | 91 | Story Rich |
+> | 92 | Atmospheric |
+> | 93 | Shooter |
+> | 94 | First-Person |
+> | 95 | Noir |
+> | 96 | Mature |
+> | 97 | Space |
+> | 98 | Platformer |
+> | 99 | Pixel Graphics |
+> | 100 | Shoot 'Em Up |
+> | 101 | Arcade |
+> | 102 | Bullet Hell |
+> | 103 | Multiplayer |
+> | 104 | Great Soundtrack |
+> | 105 | Aliens |
+> | 106 | Mechs |
+> | 107 | Robots |
+> | 108 | Base-Building |
+> | 109 | Competitive |
+> | 110 | Free to Play |
+> | 111 | Dungeon Crawler |
+> | 112 | Classic |
+> | 113 | Co-op |
+> | 114 | Horror |
+> | 115 | Zombies |
+> | 116 | Top-Down |
+> | 117 | Survival |
+> | 118 | Open World |
+> | 119 | Sandbox |
+> | 120 | Exploration |
+> | 121 | Crafting |
+> | 122 | Post-apocalyptic |
+> | 123 | Survival Horror |
+> | 124 | Medieval |
+> | 125 | Gore |
+> | 126 | Violent |
+> | 127 | Third Person |
+> | 128 | Swordplay |
+> | 129 | PvP |
+> | 130 | Team-Based |
+> | 131 | Class-Based |
+> | 132 | Difficult |
+> | 133 | Historical |
+> | 134 | JRPG |
+> | 135 | Retro |
+> | 136 | RPGMaker |
+> | 137 | Detective |
+> | 138 | Rogue-like |
+> | 139 | Mystery |
+> | 140 | Turn-Based |
+> | 141 | Tactical |
+> | 142 | Hacking |
+> | 143 | Lovecraftian |
+> | 144 | World War I |
+> | 145 | Side Scroller |
+> | 146 | 2D |
+> | 147 | Match 3 |
+> | 148 | Rogue-lite |
+> | 149 | Top-Down Shooter |
+> | 150 | Perma Death |
+> | 151 | GameMaker |
+> | 152 | Short |
+> | 153 | Dark |
+> | 154 | Cute |
+> | 155 | Fantasy |
+> | 156 | Isometric |
+> | 157 | Party-Based RPG |
+> | 158 | CRPG |
+> | 159 | Economy |
+> | 160 | Space Sim |
+> | 161 | Flight |
+> | 162 | Trading |
+> | 163 | FMV |
+> | 164 | Fast-Paced |
+> | 165 | Stylized |
+> | 166 | Psychedelic |
+> | 167 | Rhythm |
+> | 168 | Physics |
+> | 169 | Moddable |
+> | 170 | Music |
+> | 171 | Online Co-Op |
+> | 172 | Funny |
+> | 173 | Management |
+> | 174 | Visual Novel |
+> | 175 | Anime |
+> | 176 | Dating Sim |
+> | 177 | Magic |
+> | 178 | Romance |
+> | 179 | Otome |
+> | 180 | War |
+> | 181 | Mars |
+> | 182 | Cyberpunk |
+> | 183 | Remake |
+> | 184 | Board Game |
+> | 185 | Choices Matter |
+> | 186 | Dark Fantasy |
+> | 187 | Nudity |
+> | 188 | Multiple Endings |
+> | 189 | Steampunk |
+> | 190 | Level Editor |
+> | 191 | World War II |
+> | 192 | Western |
+> | 193 | Cartoony |
+> | 194 | Point & Click |
+> | 195 | Hidden Object |
+> | 196 | Pirates |
+> | 197 | Voxel |
+> | 198 | Driving |
+> | 199 | Card Game |
+> | 200 | Minimalist |
+> | 201 | Mouse only |
+> | 202 | Experimental |
+> | 203 | Narration |
+> | 204 | Realistic |
+> | 205 | 3D Platformer |
+> | 206 | Family Friendly |
+> | 207 | Colorful |
+> | 208 | Time Travel |
+> | 209 | 3D Vision |
+> | 210 | Controller |
+> | 211 | Replay Value |
+> | 212 | Real-Time |
+> | 213 | City Builder |
+> | 214 | Split Screen |
+> | 215 | Cult Classic |
+> | 216 | Loot |
+> | 217 | PvE |
+> | 218 | Inventory Tetris |
+> | 219 | MMORPG |
+> | 220 | Building |
+> | 221 | 4X |
+> | 222 | Grand Strategy |
+> | 223 | Games Workshop |
+> | 224 | Hand-drawn |
+> | 225 | Metroidvania |
+> | 226 | Kickstarter |
+> | 227 | Naval |
+> | 228 | Stealth |
+> | 229 | Trains |
+> | 230 | Surreal |
+> | 231 | Crowdfunded |
+> | 232 | Episodic |
+> | 233 | Touch-Friendly |
+> | 234 | Beat 'em up |
+> | 235 | Fighting |
+> | 236 | Destruction |
+> | 237 | Word Game |
+> | 238 | 2D Fighter |
+> | 239 | MOBA |
+> | 240 | Futuristic |
+> | 241 | Hex Grid |
+> | 242 | Dinosaurs |
+> | 243 | Score Attack |
+> | 244 | Dystopian |
+> | 245 | Sniper |
+> | 246 | Tanks |
+> | 247 | Science |
+> | 248 | Education |
+> | 249 | America |
+> | 250 | Movie |
+> | 251 | Documentary |
+> | 252 | Linear |
+> | 253 | Wargame |
+> | 254 | Arena Shooter |
+> | 255 | Rome |
+> | 256 | Dark Humor |
+> | 257 | LEGO |
+> | 258 | Superhero |
+> | 259 | Comic Book |
+> | 260 | Pinball |
+> | 261 | Star Wars |
+> | 262 | Parkour |
+> | 263 | Gothic |
+> | 264 | Lara Croft |
+> | 265 | Action-Adventure |
+> | 266 | Politics |
+> | 267 | Military |
+> | 268 | Vampire |
+> | 269 | Blood |
+> | 270 | Mod |
+> | 271 | Cinematic |
+> | 272 | Cartoon |
+> | 273 | Bowling |
+> | 274 | 1990's |
+> | 275 | 6DOF |
+> | 276 | Crime |
+> | 277 | TrackIR |
+> | 278 | Offroad |
+> | 279 | Conspiracy |
+> | 280 | Abstract |
+> | 281 | 4 Player Local |
+> | 282 | Chess |
+> | 283 | Based On A Novel |
+> | 284 | Tactical RPG |
+> | 285 | Satire |
+> | 286 | e-sports |
+> | 287 | Capitalism |
+> | 288 | Game Development |
+> | 289 | Ninja |
+> | 290 | 2.5D |
+> | 291 | Strategy RPG |
+> | 292 | Diplomacy |
+> | 293 | Agriculture |
+> | 294 | Typing |
+> | 295 | Supernatural |
+> | 296 | Bullet Time |
+> | 297 | Dragons |
+> | 298 | Assassin |
+> | 299 | God Game |
+> | 300 | Horses |
+> | 301 | Warhammer 40K |
+> | 302 | Memes |
+> | 303 | Psychological |
+> | 304 | Underwater |
+> | 305 | Relaxing |
+> | 306 | Cold War |
+> | 307 | Batman |
+> | 308 | Hunting |
+> | 309 | Political |
+> | 310 | 1980s |
+> | 311 | Programming |
+> | 312 | Martial Arts |
+> | 313 | Demons |
+> | 314 | Time Attack |
+> | 315 | Audio Production |
+> | 316 | Soccer |
+> | 317 | Football |
+> | 318 | Video Production |
+> | 319 | Co-op Campaign |
+> | 320 | Benchmark |
+> | 321 | Mining |
+> | 322 | Lore-Rich |
+> | 323 | Illuminati |
+> | 324 | Software |
+> | 325 | Heist |
+> | 326 | Rail Shooter |
+> | 327 | On-Rails Shooter |
+> | 328 | Soundtrack |
+> | 329 | Modern |
+> | 330 | Gambling |
+> | 331 | Spelling |
+> | 332 | Early Access |
+> | 339 | decommissioned 💸 |
+> | 340 | Basketball |
+> | 341 | Transhumanism |
+> | 342 | Mythology |
+> | 343 | Hardware |
+> | 344 | Steam Machine |
+> | 366 | Steam Cloud |
+> | 367 | Full controller support |
+> | 368 | Partial controller support |
+> | 389 | VR |
+> | 403 | Female Protagonist |
+> | 404 | Sexual Content |
+> | 405 | Massively Multiplayer |
+> | 406 | Third-Person Shooter |
+> | 407 | Turn-Based Tactics |
+> | 408 | Turn-Based Strategy |
+> | 409 | Turn-Based Combat |
+> | 410 | Trading Card Game |
+> | 412 | Puzzle-Platformer |
+> | 413 | Local Multiplayer |
+> | 414 | Werewolves |
+> | 415 | Psychological Horror |
+> | 416 | Twin Stick Shooter |
+> | 417 | Villain Protagonist |
+> | 418 | Time Manipulation |
+> | 419 | Logic |
+> | 420 | Procedural Generation |
+> | 421 | Character Customization |
+> | 422 | Clicker |
+> | 423 | Alternate History |
+> | 424 | Resource Management |
+> | 425 | Golf |
+> | 426 | Mini Golf |
+> | 427 | Music-Based Procedural Generation |
+> | 428 | Grid-Based Movement |
+> | 429 | Design & Illustration |
+> | 430 | Walking Simulator |
+> | 431 | Base Building |
+> | 432 | Real Time Tactics |
+> | 433 | Quick-Time Events |
+> | 434 | NSFW |
+> | 435 | Spectacle fighter |
+> | 436 | Character Action Game |
+> | 437 | Real-Time with Pause |
+> | 438 | Thriller |
+> | 439 | Choose Your Own Adventure |
+> | 440 | Text-Based |
+> | 441 | Interactive Fiction |
+> | 442 | Runner |
+> | 443 | Silent Protagonist |
+> | 444 | Gaming |
+> | 445 | Inventory Management |
+> | 446 | Sokoban |
+> | 447 | Animation & Modeling |
+> | 448 | Software Training |
+> | 449 | Dark Comedy |
+> | 450 | Tutorial |
+> | 451 | Drama |
+> | 452 | Fishing |
+> | 453 | Nonlinear |
+> | 454 | Sailing |
+> | 455 | Wrestling |
+> | 456 | Experience |
+> | 457 | Underground |
+> | 458 | Mystery Dungeon |
+> | 459 | Gun Customization |
+> | 460 | Intentionally Awkward Controls |
+> | 461 | Conversation |
+> | 462 | Asynchronous Multiplayer |
+> | 463 | 360 Video |
+> | 464 | Investigation |
+> | 465 | Dynamic Narration |
+> | 466 | Artificial Intelligence |
+> | 467 | Faith |
+> | 468 | Pool |
+> | 469 | Cycling |
+> | 470 | Bikes |
+> | 471 | Voice Control |
+> | 472 | Foreign |
+> | 473 | achievements |
+> | 474 | Feature Film |
+> | 477 | Minigames |
+> | 478 | Time Management |
+> | 480 | Dungeons & Dragons |
+> | 481 | Steam Limited |
+> | 484 | dead game 👻 |
+> | 485 | Masterpiece |
+> | 486 | 3D |
+> | 487 | Beautiful |
+> | 488 | Epic |
+> | 489 | Addictive |
+> | 490 | Old School |
+> | 491 | Emotional |
+> | 492 | Unforgiving |
+> | 493 | Souls-like |
+> | 494 | Sequel |
+> | 495 | Dog |
+> | 498 | delisted |
+> | 499 | Battle Royale |
+> | 500 | banned |
+> | 501 | purchase disabled |
+> | 504 | Tennis |
+> | 505 | Baseball |
+> | 506 | Snowboarding |
+> | 507 | Snow |
+> | 508 | Skating |
+> | 509 | BMX |
+> | 510 | Hockey |
+> | 511 | Skateboarding |
+> | 512 | Skiing |
+> | 514 | Motocross |
+> | 515 | ATV |
+> | 516 | Motorbike |
+> | 517 | Submarine |
+> | 518 | Jet |
+> | 519 | Cats |
+> | 520 | Adult Only 🔞 |
+> | 522 | Transportation |
+> | 523 | Immersive Sim |
+> | 524 | Solitaire |
+> | 525 | Automation |
+> | 526 | Nature |
+> | 527 | Asymmetric VR |
+> | 528 | eSports |
+> | 529 | LGBTQ+ |
+> | 530 | Social Deduction |
+> | 531 | Steam plus one |
+> | 535 | Philosophical |
+> | 536 | No cost |
+> | 537 | Remote Play Together |
+> | 538 | Remote Play on Phone |
+> | 539 | Remote Play on Tablet |
+> | 540 | Remote Play on TV |
+> | 541 | Cross-Platform Multiplatform |
+> | 542 | Steam Workshop |
+> | 543 | Captions available |
+> | 544 | Free on Demand |
+> | 545 | Puzzle Platformer |
+> | 546 | Hentai |
+> | 547 | 2D Platformer |
+> | 548 | Roguelite |
+> | 549 | Roguelike |
+> | 550 | Vehicular Combat |
+> | 551 | 3D Fighter |
+> | 552 | Precision Platformer |
+> | 553 | Archery |
+> | 554 | Trivia |
+> | 555 | Hero Shooter |
+> | 556 | Auto Battler |
+> | 557 | Combat Racing |
+> | 558 | Card Battler |
+> | 559 | Tabletop |
+> | 560 | Boxing |
+> | 561 | Combat |
+> | 562 | Colony Sim |
+> | 563 | Roguevania |
+> | 564 | Naval Combat |
+> | 565 | Collectathon |
+> | 566 | Automobile Sim |
+> | 567 | Life Sim |
+> | 568 | Outbreak Sim |
+> | 569 | Traditional Roguelike |
+> | 570 | Medical Sim |
+> | 571 | Free on Demand Fix |
+> | 572 | Looter Shooter |
+> | 573 | Steam plus zero fix |
+> | 574 | Deckbuilding |
+> | 575 | Action Roguelike |
+> | 576 | Farming Sim |
+> | 577 | Idler |
+> | 578 | Open World Survival Craft |
+> | 579 | Political Sim |
+> | 580 | In-App Purchases |
+> | 581 | Steam plus zero |
+> | 582 | + High-Quality Audio |
+> | 583 | Ambient |
+> | 584 | Electronic |
+> | 585 | Electronic Music |
+> | 586 | Instrumental Music |
+> | 588 | Rock Music |
+> | 589 | Retired App ⎚ |
+> | 590 | soon-to-be-decommissioned |
+> | 591 | Leaderboards |
+> | 592 | New Users Only |
+> | 594 | included with another choice |
+> | 597 | Valve Anti-Cheat enabled |
+> | 598 | Party |
+> | 599 | Party Game |
+> | 600 | Roguelike Deckbuilder |
+> | 601 | Farming |
+> | 602 | Narrative |
+> | 603 | Nostalgia |
+> | 604 | Immersive |
+> | 605 | Star Trek |
+> | 606 | Well-Written |
+> | 607 | Reboot |
+> | 608 | Spaceships |
+> | 609 | Action RTS |
+> | 610 | Breathtaking |
+> | 611 | Beta given away |
+> | 612 | Non-Steam bundled |
+> | 614 | No Group Buy 🚸 |
+> | 615 | Creature Collector |
+> | 616 | 8-bit Music |
+> | 617 | Potential mistake ⚠ |
+> | 618 | server shutdown 🛑 |
+> | 619 | Cooking |
 
 # Giveaway
 > | **ID** | **Value** |
