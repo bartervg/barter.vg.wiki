@@ -483,6 +483,55 @@
 # Source
 > | **ID** | **Value** |
 > |:---|:---|
+> | 1 | Steam |
+> | 2 | Steam Package |
+> | 3 | Humble Bundle |
+> | 4 | GOG.com |
+> | 5 | Origin |
+> | 6 | Desura |
+> | 7 | Indiegala |
+> | 9 | Groupees |
+> | 11 | GamersGate |
+> | 12 | Amazon |
+> | 13 | Humble Store |
+> | 14 | Ubisoft Connect |
+> | 19 | Steam Item |
+> | 24 | IndieGameStand |
+> | 25 | Nintendo 3DS |
+> | 26 | WiiU |
+> | 28 | itch.io |
+> | 32 | Telltale Games |
+> | 37 | Square Enix |
+> | 51 | PlayStation 4 |
+> | 52 | PlayStation 3 |
+> | 53 | Xbox 360 |
+> | 54 | Xbox One |
+> | 57 | Barter.vg |
+> | 61 | Unspecified Platform |
+> | 66 | Epic Games Store |
+> | 67 | Twitch |
+> | 77 | PSVita |
+> | 78 | PSN |
+> | 80 | battle.net |
+> | 84 | Fangamer |
+> | 85 | Humble Trove |
+> | 110 | Discord |
+> | 112 | Rockstar Social Club |
+> | 129 | Oculus |
+> | 133 | Microsoft Store |
+> | 139 | Stardock |
+> | 146 | Xbox Live |
+> | 147 | ArenaNet |
+> | 148 | Bethesda.net |
+> | 150 | Kartridge |
+> | 175 | Unity Asset Store |
+> | 176 | Apple |
+> | 177 | GameDev.tv |
+> | 178 | Zenva Academy |
+> | 179 | Google |
+> | 183 | Nintendo Switch |
+> | 219 | Playstation 5 |
+> | 222 | Corel |
 
 # Tag
 > | **ID** | **Name** | **Description**
