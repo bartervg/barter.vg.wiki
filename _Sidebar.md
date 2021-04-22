@@ -22,14 +22,14 @@
  * GET /u/:user_id/c/json
  * GET /u/:user_id/d/json
  * GET /u/:user_id/f/json
- * [GET /u/:user_id/json](https://github.com/bartervg/barter.vg/wiki/GET--u-:user_id-json)
+ * [GET /u/:user_id/json](/bartervg/barter.vg/wiki/Get-User-(v1))
  * GET /u/:user_id/l/json
  * GET /u/:user_id/o/json
  * [GET /u/:user_id/o/:offer_id/json](/bartervg/barter.vg/wiki/Get-Offer-(v1))
  * GET /u/:user_id/t/f/:user_id/json
  * GET /u/:user_id/t/json
  * GET /u/:user_id/w/json
- * [GET /u/json](https://github.com/bartervg/barter.vg/wiki/GET--u-json)
+ * [GET /u/json](/bartervg/barter.vg/wiki/Get-Users-(v1))
  * POST /u/:user_id/o/json
 
 # Barter API v2 Docs
