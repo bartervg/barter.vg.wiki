@@ -1,6 +1,7 @@
 # Index
  * [Genre ID](#genre)
  * [Giveaway ID](#giveaway)
+ * [Language ID](#language)
  * [Region ID](#region)
  * [Source ID](#source)
  * [Tag ID](#tag)
@@ -484,6 +485,10 @@
 > | 619 | Cooking |
 
 # Giveaway
+> | **ID** | **Value** |
+> |:---|:---|
+
+# Language
 > | **ID** | **Value** |
 > |:---|:---|
 
