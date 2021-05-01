@@ -489,6 +489,7 @@
 # Source
 > | **ID** | **Value** |
 > |:---|:---|
+> | 0 | *Empty* (Unspecified) |
 > | 1 | Steam |
 > | 2 | Steam Package |
 > | 3 | Humble Bundle |
@@ -496,48 +497,221 @@
 > | 5 | Origin |
 > | 6 | Desura |
 > | 7 | Indiegala |
+> | 8 | Fanatical |
 > | 9 | Groupees |
+> | 10 | Indie Royale |
 > | 11 | GamersGate |
 > | 12 | Amazon |
 > | 13 | Humble Store |
 > | 14 | Ubisoft Connect |
+> | 15 | Lazy Guys Bundle |
+> | 16 | Green Light Bundle |
+> | 17 | DailyIndieGame |
+> | 18 | Flying Bundle |
 > | 19 | Steam Item |
+> | 20 | Green Man Gaming |
+> | 21 | Nuuvem |
+> | 22 | MacGameStore |
+> | 23 | Playinjector |
 > | 24 | IndieGameStand |
 > | 25 | Nintendo 3DS |
 > | 26 | WiiU |
+> | 27 | Coinplay.io |
 > | 28 | itch.io |
+> | 29 | Super-Duper Bundle |
+> | 30 | one more bundle |
+> | 31 | Cubic Bundle |
 > | 32 | Telltale Games |
+> | 33 | HRK |
+> | 34 | WinGameStore |
+> | 35 | Steam Greenlight |
+> | 36 | Orlygift |
 > | 37 | Square Enix |
+> | 38 | OtakuMaker |
+> | 39 | Bundle Kings |
+> | 40 | GameBundle |
+> | 41 | Chrono.gg |
+> | 42 | DLGamer |
+> | 43 | Gamesplanet |
+> | 44 | Sila Games |
+> | 45 | Bunch of Keys |
+> | 46 | G2A |
+> | 47 | Steamground |
+> | 48 | 99 Cent Bundle |
+> | 49 | Redacted Network |
+> | 50 | Bread Box Bundle |
 > | 51 | PlayStation 4 |
 > | 52 | PlayStation 3 |
 > | 53 | Xbox 360 |
 > | 54 | Xbox One |
+> | 55 | Steamgifts.com |
+> | 56 | MarvelousCrate |
 > | 57 | Barter.vg |
+> | 58 | GoGoBundle |
+> | 59 | CDKeys.com |
+> | 60 | Kinguin |
 > | 61 | Unspecified Platform |
+> | 62 | Otaku Bundle |
+> | 63 | DogeBundle |
+> | 64 | Plati |
+> | 65 | Steamtrades.com |
 > | 66 | Epic Games Store |
 > | 67 | Twitch |
+> | 68 | IndieDeals.net |
+> | 69 | The Indie Games Bundle |
+> | 70 | Tiltify |
+> | 71 | Tremor Games |
+> | 72 | Games Republic |
+> | 73 | 2game |
+> | 74 | Direct2Drive |
+> | 75 | Dreamgate |
+> | 76 | Newegg |
 > | 77 | PSVita |
 > | 78 | PSN |
+> | 79 | Embloo |
 > | 80 | battle.net |
+> | 81 | Gamivo |
+> | 82 | Get Games Go |
+> | 83 | G2play |
 > | 84 | Fangamer |
 > | 85 | Humble Trove |
+> | 86 | Steam-tracker |
+> | 87 | Blink Bundle |
+> | 88 | Games Rage |
+> | 89 | Bundle Bandits |
+> | 90 | Bundle Central |
+> | 91 | Bundle Dragon |
+> | 92 | Bundle In A Box |
+> | 93 | Cult of Mac |
+> | 94 | Eurobundle |
+> | 95 | gram.pl |
+> | 96 | Indie Ammo Box |
+> | 97 | IndieBundle |
+> | 98 | KissMyBundles |
+> | 99 | MadOrc |
+> | 100 | Paddle |
+> | 101 | PayWUW |
+> | 102 | Peon Bundle |
+> | 103 | Gameolith |
+> | 104 | Select n' Play |
+> | 105 | ShinyLoot |
+> | 106 | StackSocial |
+> | 107 | Universala |
+> | 108 | VODO |
+> | 109 | CY Bundle |
 > | 110 | Discord |
+> | 111 | lequestore |
 > | 112 | Rockstar Social Club |
+> | 113 | From boxed copy |
+> | 114 | PuppyGames |
+> | 115 | Indie-games pack |
+> | 116 | Super Shock Bundle |
+> | 117 | Charlie's Games |
+> | 118 | Buy Games Not Socks |
+> | 119 | Subsoap |
+> | 120 | Bitcoin Bundle |
+> | 121 | IndieFort |
+> | 122 | Voidu |
+> | 123 | gemly |
+> | 124 | akens.ru |
+> | 125 | FarmKEYS |
+> | 126 | TKFG |
+> | 127 | Greenlight Arcade |
+> | 128 | H2O Bundle |
 > | 129 | Oculus |
+> | 130 | Razer |
+> | 131 | Alienware |
+> | 132 | IGN |
 > | 133 | Microsoft Store |
+> | 134 | Alpha Bundle |
+> | 135 | Opium Pulses |
+> | 137 | BrightLocker |
+> | 138 | Oy Vey Keys |
 > | 139 | Stardock |
+> | 140 | Loot Crate |
+> | 141 | Allyouplay |
+> | 142 | Best Buy |
+> | 143 | GAME UK |
+> | 144 | Gamebillet |
+> | 145 | GameStop |
 > | 146 | Xbox Live |
 > | 147 | ArenaNet |
 > | 148 | Bethesda.net |
+> | 149 | Gamehag |
 > | 150 | Kartridge |
+> | 151 | LootBoy |
+> | 152 | Dlh.net |
+> | 153 | GiveAway.su |
+> | 154 | Gleam |
+> | 155 | GAMEHUNT |
+> | 156 | GrabFreeGame |
+> | 157 | Who's Gaming Now?! |
+> | 158 | KeyJoker |
+> | 159 | From Dev / Pub |
+> | 160 | WeGame X |
+> | 161 | Indie Face Kick |
+> | 162 | Gamecode.win |
+> | 163 | MarvelousGA |
+> | 164 | Gamezito |
+> | 165 | Bananagiveaway.com |
+> | 166 | GiveawayHopper |
+> | 167 | Chubkeys |
+> | 168 | SteelSeries |
+> | 169 | Project Z |
+> | 170 | Indie DB |
+> | 171 | MMORPG.com |
+> | 172 | Zeepond |
+> | 173 | Game Junkie |
+> | 174 | Last Best Offer |
 > | 175 | Unity Asset Store |
 > | 176 | Apple |
 > | 177 | GameDev.tv |
 > | 178 | Zenva Academy |
 > | 179 | Google |
+> | 180 | NVIDIA |
 > | 183 | Nintendo Switch |
+> | 184 | AMD Rewards |
+> | 185 | NVIDIA Rewards |
+> | 186 | Givekey.ru |
+> | 187 | MMOBomb |
+> | 188 | Prys |
+> | 189 | Takekey.ru |
+> | 190 | MMOGames.com |
+> | 191 | FreeToGame.com |
+> | 192 | Giveaway of the Day |
+> | 193 | ChampionFlow |
+> | 194 | BANDAI NAMCO |
+> | 195 | Jackbox Games |
+> | 196 | Victorage Giveaways |
+> | 197 | OVERKILL Software |
+> | 198 | Running With Scissors |
+> | 199 | io interactive |
+> | 200 | dupedornot |
+> | 201 | GamesBolt |
+> | 202 | Keyhub |
+> | 203 | PC Gamer |
+> | 204 | Grab The Games |
+> | 205 | Kickstarter |
+> | 206 | Intel |
+> | 207 | GAMESLOAD |
+> | 208 | MMOGA |
+> | 209 | SONKWO |
+> | 210 | Eneba |
+> | 211 | 3Kropki.pl |
+> | 212 | Godankey |
+> | 213 | FreeAnywhere.net |
+> | 214 | Idle-Empire |
+> | 215 | Yuplay.ru |
+> | 216 | Gaming Dragons |
+> | 217 | Gamazavr.ru |
+> | 218 | Elkjøp / Elgiganten |
 > | 219 | Playstation 5 |
+> | 220 | Kalypso Media |
+> | 221 | Gameflip |
 > | 222 | Corel |
+> | 223 | Keysora |
+> | 224 | CJS-CDKeys |
+> | 225 | Playism |
 
 # Tag
 > | **ID** | **Name** | **Description**
