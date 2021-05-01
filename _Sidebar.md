@@ -23,7 +23,7 @@
  * GET /u/:user_id/d/json
  * GET /u/:user_id/f/json
  * [GET /u/:user_id/json](/bartervg/barter.vg/wiki/Get-User-(v1))
- * GET /u/:user_id/l/json
+ * [GET /u/:user_id/l/json](/bartervg/barter.vg/wiki/Get-User-Library-(v1))
  * GET /u/:user_id/o/json
  * [GET /u/:user_id/o/:offer_id/json](/bartervg/barter.vg/wiki/Get-Offer-(v1))
  * [GET /u/:user_id/o/accepted/json](/bartervg/barter.vg/wiki/Get-Accepted-Offer-IDs-(v1))
