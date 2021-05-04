@@ -454,8 +454,30 @@ Steam User Tags (and categories, denoted with *). Retrieved from and synced with
 
 
 # Giveaway
+The giveaway types including deprecated (*) 
 > | **ID** | **Value** |
 > |:---|:---|
+> | 	0	 | 	Not Specified	 |	
+> | 	1	 | 	Free Key	 |	
+> | 	2	 | 	Free Key That Expires	 |	
+> | 	3	 | 	Add To Account For Free	 |	
+> | 	4	 | 	Limited (1000 or fewer keys)	 |	
+> | 	5	 | 	Revoked	 |	
+> | 	6	 | 	Free to play	 |	
+> | 	7	 | 	Twitch Prime*	 |	
+> | 	8	 | 	PlayStation Plus*	 |	
+> | 	9	 | 	Xbox Live Gold*	 |	
+> | 	10	 | 	Imported list*	 |	
+> | 	11	 | 	Spend Coins at Brightlocker*	 |	
+> | 	12	 | 	Free beta that may deactivate	 |	
+> | 	13	 | 	Error / delete	 |	
+> | 	14	 | 	Price glitch	 |	
+> | 	15	 | 	Lottery / Chance	 |	
+> | 	16	 | 	Demo key	 |	
+> | 	17	 | 	Steamgifts 5000 or more	 |	
+> | 	18	 | 	Free with purchase	 |	
+> | 	19	 | 	Beta key revoked	 |	
+> | 	20	 | 	Random Free Key	 |	
 
 # Language
 > | **ID** | **Value** |
