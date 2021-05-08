@@ -17,6 +17,9 @@
 > | `error` | string | An error message |
 > "quantity" the quantity set in the offer, i.e. offering 1 of this  
 > "tradable_quantity" the quantity of tradables, I have one of this
+> "bundles_available" | | in this number of currently available bundles or specials
+> "bundles_packages" | | number of times item has been bundled as a package 
+>  "bundles_all" | | number of times item has been bundled as an app
 > `TODO: Add the rest...`
 
 ## Example
