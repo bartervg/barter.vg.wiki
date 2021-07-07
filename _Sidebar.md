@@ -7,7 +7,7 @@
  * [GET /app/:app_id/settings/json](/bartervg/barter.vg/wiki/Get-App-Settings-(v1))
  * [GET /browse/bundles/json](/bartervg/barter.vg/wiki/Get-Bundle-Counts-(v1))
  * [GET /browse/cards/json](/bartervg/barter.vg/wiki/Get-Trading-Card-Counts-(v1))
- * GET /browse/dlc/json
+ * [GET /browse/dlc/json](/bartervg/barter.vg/wiki/Get-DLC-List-(v1))
  * GET /browse/json
  * GET /browse/tag/:tag_id/json
  * GET /bundle/:bundle_id/json
