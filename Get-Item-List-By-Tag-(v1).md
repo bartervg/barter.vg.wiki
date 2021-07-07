@@ -3,6 +3,11 @@
 > **Host**: `barter.vg` or `bartervg.com`
 > 
 > **Path**: `/browse/tag/:tag_id/json`
+> 
+> **Variables**:
+> | **Name** | **Type** | **Description** |
+> |:---|:---|:---|
+> | `:tag_id` | number | The [tag ID](https://github.com/bartervg/barter.vg/wiki/ID-List#tag) |
 ## Response
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
