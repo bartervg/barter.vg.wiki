@@ -3,6 +3,11 @@
 > **Host**: `barter.vg` or `bartervg.com`
 > 
 > **Path**: `/bundle/:bundle_id/json`
+> 
+> **Variables**:
+> | **Name** | **Type** | **Description** |
+> |:---|:---|:---|
+> | `:bundle_id` | number | The [bundle ID](https://github.com/bartervg/barter.vg/wiki/Get-Bundles-(v1)) |
 ## Response
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
