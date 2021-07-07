@@ -7,20 +7,20 @@
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
 > | `bundles` | object | `TODO` |
-> | `bundles.1154` | object | `TODO` |
-> | `bundles.1154.meta` | object | `TODO` |
-> | `bundles.1154.meta.store` | number | `TODO` |
-> | `bundles.1154.meta.storename` | string | `TODO` |
-> | `bundles.1154.meta.start` | number | `TODO` |
-> | `bundles.1154.meta.end` | number | `TODO` |
-> | `bundles.1154.meta.url` | string | `TODO` |
-> | `bundles.1154.meta.title` | string | `TODO` |
-> | `bundles.1154.games` | object | `TODO` |
-> | `bundles.1154.games.:index` | object | `TODO` |
-> | `bundles.1154.games.:index.type` | number | `TODO` |
-> | `bundles.1154.games.:index.id` | number | `TODO` |
-> | `bundles.1154.games.:index.item_id` | number | `TODO` |
-> | `bundles.1154.games.:index.tier` | number | `TODO` |
+> | `bundles.:bundle_id` | object | `TODO` |
+> | `bundles.:bundle_id.meta` | object | `TODO` |
+> | `bundles.:bundle_id.meta.store` | number | `TODO` |
+> | `bundles.:bundle_id.meta.storename` | string | `TODO` |
+> | `bundles.:bundle_id.meta.start` | number | `TODO` |
+> | `bundles.:bundle_id.meta.end` | number | `TODO` |
+> | `bundles.:bundle_id.meta.url` | string | `TODO` |
+> | `bundles.:bundle_id.meta.title` | string | `TODO` |
+> | `bundles.:bundle_id.games` | object | `TODO` |
+> | `bundles.:bundle_id.games.:index` | object | `TODO` |
+> | `bundles.:bundle_id.games.:index.type` | number | `TODO` |
+> | `bundles.:bundle_id.games.:index.id` | number | `TODO` |
+> | `bundles.:bundle_id.games.:index.item_id` | number | `TODO` |
+> | `bundles.:bundle_id.games.:index.tier` | number | `TODO` |
 
 ## Example
 ```
