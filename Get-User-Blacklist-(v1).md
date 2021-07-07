@@ -3,6 +3,11 @@
 > **Host**: `barter.vg` or `bartervg.com`
 > 
 > **Path**: `/u/:user_id/b/json`
+> 
+> **Variables**:
+> | **Name** | **Type** | **Description** |
+> |:---|:---|:---|
+> | `:user_id` | string | The hex ID of the barter.vg user |
 ## Response
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
