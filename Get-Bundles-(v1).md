@@ -29,7 +29,8 @@ GET https://barter.vg/bundles/json
 ```json
 {
     "bundles": {
-        "1154": {            "meta": {
+        "1154": {
+            "meta": {
                 "store": 33,
                 "storename": "HRK",
                 "start": 1446519600,
