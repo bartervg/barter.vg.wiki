@@ -10,7 +10,7 @@ Other beginner resources: https://barter.vg/help/   https://barter.vg/#faq   htt
 
 Have:Want ratio is the number of different traders who have a game available to trade on barter, in ratio to the number of people that want it/ have it wishlisted. High tradable low wishlisted games are easier to come by and would be ideal to trade for high tradable games you might have, you can do this by looking at your wishlist tab by highest haves. 
 
-Getting familiar with this aspect of barter will help you enormously to avoid falling for a regrettable offer that someone looking to take advantage of your lack of experience will send you. Keep a close eye on past or recent humble choice (https://barter.vg/bundles/3/161/ ) games, as the number of tradables will explode at the start of every months, with grey market prices dipping as low as 30 or 40 cents, and copies available on barter inflate to as many as 200-500. Other recent bundles (https://barter.vg/bundles/ ) would be good to keep an eye on, but they don’t have nearly the same fluctuation in value that accompanies humble choice games.
+Getting familiar with this aspect of barter will help you enormously to avoid falling for a regrettable offer that someone looking to take advantage of your lack of experience will send you. Keep a close eye on past or recent [humble choice](https://barter.vg/bundles/3/161/) games, as the number of tradables will explode at the start of every months, with grey market prices dipping as low as 30 or 40 cents, and copies available on barter inflate to as many as 200-500. Other [recent bundles](https://barter.vg/bundles/) would be good to keep an eye on, but they don’t have nearly the same fluctuation in value that accompanies humble choice games.
 
 ## IsThereAnyDeal(ITAD)/SteamDB Historical Lows
 
@@ -24,14 +24,13 @@ Games such as f1 2011/2012 or poker night at the inventory 1 or 2 might seem eas
 
 ## The Grey key market and gg.deals/allkeyshops
 
-What is the grey market? The grey market is basically any site that unofficially sells video game keys, such as G2A, Kinguin, Gamivo, Eneba. By unofficial I mean that the sites have no direct relationship with steam/game developers. The keys are re-sold by other people and have no guarantee that they’ll work, as well as likely being acquired through credit card fraud, [ so a person steals a credit card, that person buys multiple keys from a source, the purchase gets charged back and the thief gets away scot free having sold those keys on the grey market, passing the charge-back onto the developer of the games initially purchased, now, there’s no way for me to stop anyone from selling or buying from grey market key sites, this is just a reason behind], passing the charge-back on to game developers (especially indie) who recommend piracy over buying from grey key markets.
+What is the grey market? The grey market is basically any site that unofficially sells video game keys, such as G2A, Kinguin, Gamivo, and Eneba. By unofficial I mean that the sites have no direct relationship with steam/game developers. The keys are re-sold by other people, and have no guarantee that they’ll work, as well as likely being acquired through credit card fraud, [ so a person steals a credit card, that person buys multiple keys from a source, the purchase gets charged back and the thief gets away scot0free having sold those keys on the grey market, passing the charge-back onto the developer of the games initially purchased, now, there’s no way for me to stop anyone from selling or buying from grey market key sites, this is just a reason behind], passing the charge-back on to game developers (especially indie) who recommend piracy over buying from grey key markets.
 
-gg.deals and allkeyshop are similar to itad, but aggregate unofficial key reselling sites instead of official sellers. They are a good resource to keep track of, especially for delisted games or humble choice games. Some prices may be far above the usual sale price for a game with little reason. Make sure to check the grey market prices for games involved in a trade before accepting (enhanced barter can help with this), as well as G2A because it has higher .
+gg.deals and allkeyshop are similar to itad, but aggregate unofficial key reselling sites instead of official sellers. They are a good resource to keep track of, especially for delisted games or humble choice games. Some prices may be far above the usual sale price for a game with little reason. Make sure to check the grey market prices for games involved in a trade before accepting (enhanced barter can help with this), as well as G2A because it has higher key sale prices, so .
 
 ## Personally Weighing the Value Systems
 
 You can value games however you want, this isn’t here to put you down for however you choose to go forward with this knowledge. It’s simply here to make you aware of all of your options and the hidden values of your unwanted games. A suggestion would be to seek 1:1 trades involving games with similar values across the board when starting out in order to build up your rep, but that’s just a suggestion.
-
 
 ## barter specific tips/ things to look out for
 
@@ -47,10 +46,12 @@ https://steamcommunity.com/groups/bartervg/discussions/0/2567564692472467707/
 ### Region Restrictions
 
 Region restricted games are tagged with 🌐. You can see which regions the lock applies to by clicking on the game bundle on its barter game page (under notices), then the  SteamGift link on its bundle page.
+
 Region excluded 🚫 is a game that isn’t included when purchasing that bundle from a certain region.
 
 Example: https://barter.vg/i/23029/   https://barter.vg/bundle/4889/  https://www.steamgifts.com/discussion/6ARbY/humble-bundle-humble-bandai-namco-bundle-4
-more info: https://help.steampowered.com/en/faqs/view/58D3-B80D-2943-3CC6 
+
+More info: https://help.steampowered.com/en/faqs/view/58D3-B80D-2943-3CC6 
 
 ### Overviews
 
@@ -72,6 +73,7 @@ https://partner.steamgames.com/doc/marketing/profile
 ### Typical Restrictions: 
 
 no +1 to library - these games do not add a game count to your total games on your steam profile, give you exp for adding to your account, or count towards the game collector badges. 
+
 https://barter.vg/u/a0/l/   https://steamcommunity.com/id/bartervg/
 
 no achievement showcase - these games can’t be shown on your steam profile’s achievement showcase.
@@ -84,11 +86,12 @@ Limited games are low sale games which currently provide no +1, no achievements 
 
 Beta keys are keys for game betas that can be revoked at any time. Originally used for play-testing before the release of a game. They are an AppID that is not updated in line with the full retail copy. Some beta play-testers have been provided full retail versions after the official release date, but this isn’t the norm. They provide no +1, no achievements showcase, and no card drops. If you trade with/for them you should treat them as usually less valuable than full retail games.
 
-However, if you happen to redeem a game with a trader, and it says that a game is for beta testing, that doesn’t necessarily mean that it is a beta key. There are games that are sold by official key sellers and activated with the title of “(game) for beta testing” or “(game) beta”, yet are full retail copies. With augmented steam you can go to your account licenses (https://store.steampowered.com/account/licenses/) and check for yourself by clicking on the SteamDB link to the left of the acquisition method for the game, and the packages tab on the side should lead you to a full retail SubID, or a beta SubID that hasn’t been updated since release.
+However, if you happen to redeem a game with a trader, and it says that a game is for beta testing, that doesn’t necessarily mean that it is a beta key. There are games that are sold by official key sellers and activated with the title of “(game) for beta testing” or “(game) beta”, yet are full retail copies. With augmented steam you can go to your [account licenses](https://store.steampowered.com/account/licenses/) and check for yourself by clicking on the SteamDB link to the left of the acquisition method for the game, and the packages tab on the side should lead you to a full retail SubID, or a beta SubID that hasn’t been updated since release.
 
-examples: https://steamdb.info/sub/360403/apps/    https://steamdb.info/app/1074520/subs/
+Examples: https://steamdb.info/sub/360403/apps/    https://steamdb.info/app/1074520/subs/    
+https://steamdb.info/sub/30675/apps/    https://steamdb.info/app/251130/
 
-more info: https://partner.steamgames.com/doc/features/keys https://partner.steamgames.com/doc/features/playtest https://partner.steamgames.com/doc/store/testing
+More info: https://partner.steamgames.com/doc/features/keys https://partner.steamgames.com/doc/features/playtest https://partner.steamgames.com/doc/store/testing
 
 dev keys
 
@@ -102,11 +105,10 @@ free to play games
 
 Free to play games are games that you currently can’t purchase, they provide no +1, no card drops, and no achievements showcase, if you purchased one of these games before they went free to play then these restrictions do not apply.  
 
-https://drive.google.com/drive/folders/1F7HAxPsBiqGLY7ae6kfG0NBYMSfJ2Z2b?usp=sharing 
+curator connect games are tagged with  on barter 
 
-curator connect games are tagged with on barter 
+These are copies of games provided by game developers to [curators](https://store.steampowered.com/curators/) (max of 100 per dev) for the purpose of steam reviews, [abusing this system](https://www.cshpicone.com/gaming/gaming-articles-content/advice-for-indie-devs-steam-curators). The way these extra copies are added to your account is by adding you as a moderator to a steam group, sending you the game directly to your account, then removing you from the steam group. This bypasses any need for manual key activation or any chance of you reselling it on the grey market. These keys provide no +1 to your steam library, no achievements showcase, and drop no cards. Some have less content than the full retail release. If you find this unethical, you can put in your bio that you wouldn’t like to receive offers involving curator copies and they should steer clear, but if you’d like to make sure that you don’t get any you may ignore these traders (there aren’t many) through their barter profiles.
 
-These are copies of games provided by game developers to curators (https://store.steampowered.com/curators/) (max of 100 per dev) for the purpose of steam reviews, abusing this system. (https://www.cshpicone.com/gaming/gaming-articles-content/advice-for-indie-devs-steam-curators). The way these extra copies are added to your account is by adding you as a moderator to a steam group, sending you the game directly to your account, then removing you from the steam group. This bypasses any need for manual key activation or any chance of you reselling it on the grey market. These keys provide no +1 to your steam library, no achievements showcase, and drop no cards. Some have less content than the full retail release. If you find this unethical, you can put in your bio that you wouldn’t like to receive offers involving curator copies and they should steer clear, but if you’d like to make sure that you don’t get any you may ignore these traders (there aren’t many) through their barter profiles .
 more info: https://barter.vg/help/1023/    https://partner.steamgames.com/doc/marketing/curators
 
 ### Different game packages 
