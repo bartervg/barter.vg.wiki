@@ -1,3 +1,6 @@
+# Ultimate Beginners Guide
+ * [Ultimate Beginners Guide](/bartervg/barter.vg/wiki/Ultimate-Beginners-Guide)
+
 # Barter API
  * [Getting started](/bartervg/barter.vg/wiki/Getting-started)
  * [ID List](/bartervg/barter.vg/wiki/ID-List)
