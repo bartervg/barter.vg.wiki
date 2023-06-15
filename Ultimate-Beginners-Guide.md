@@ -69,21 +69,19 @@ After a successful completed trade by both traders it’s common courtesy to lea
 
 ### Games with Profile Feature Restrictions
 
-https://partner.steamgames.com/doc/features/keys
-https://partner.steamgames.com/doc/store/application/packages
-https://partner.steamgames.com/doc/store/testing
-https://partner.steamgames.com/doc/marketing/profile
+Info: https://partner.steamgames.com/doc/features/keys     https://partner.steamgames.com/doc/store/application/packages
+https://partner.steamgames.com/doc/store/testing    https://partner.steamgames.com/doc/marketing/profile
 
 ### Typical Restrictions: 
 
 no +1 to library - these games do not add a game count to your total games on your steam profile, give you exp for adding to your account, or count towards the game collector badges. 
-https://barter.vg/u/a0/l/   https://steamcommunity.com/id/bartervg/
+Example: https://barter.vg/u/a0/l/   https://steamcommunity.com/id/bartervg/
 
 no achievement showcase - these games can’t be shown on your steam profile’s achievement showcase.
 
 no card drops – these games drop no cards, a common restriction for free-to-play games, in place to stop card farmers from getting money from free games.
 
-Restricted Types of Keys:
+### Restricted Types of Keys:
 
 Limited games are low sale games which currently provide no +1, no achievements showcase, and no card drops. Signified with the ⚙️ icon on barter, but after they sell enough copies (totaling $1000 dollars) directly through the steam store then those restrictions are removed. This is simply in place to stop cheap/low sales games from being used for achievement/card farming. This type of key has no trading restrictions, they are redeemed as normal retail copies.
 
@@ -96,50 +94,61 @@ https://steamdb.info/sub/30675/apps/    https://steamdb.info/app/251130/
 
 More info: https://partner.steamgames.com/doc/features/keys https://partner.steamgames.com/doc/features/playtest https://partner.steamgames.com/doc/store/testing
 
-dev keys
+Dev keys
 
 devcomp keys are meant for developers and publishers only, for the purposes of internal testing, not for resale. They provide no +1, no card drops, and no achievements showcase
 
-review keys
+Review keys
 
 Review keys are meant for reviewers off of steam such as magazines or youtubers, and can be revoked at any time, they provide no +1, no card drops, and no achievements showcase
 
-free to play games
+Free to play games
 
 Free to play games are games that you currently can’t purchase, they provide no +1, no card drops, and no achievements showcase, if you purchased one of these games before they went free to play then these restrictions do not apply.  
 
-curator connect games are tagged with on barter 
+Curator Connect Games are tagged with ![curator connect barter tag](https://bartervg.com/imgs/nav/curator.png) on barter 
 
 These are copies of games provided by game developers to [curators](https://store.steampowered.com/curators/) (max of 100 per dev) for the purpose of steam reviews, [abusing this system](https://www.cshpicone.com/gaming/gaming-articles-content/advice-for-indie-devs-steam-curators). The way these extra copies are added to your account is by adding you as a moderator to a steam group, sending you the game directly to your account, then removing you from the steam group. This bypasses any need for manual key activation or any chance of you reselling it on the grey market. These keys provide no +1 to your steam library, no achievements showcase, and drop no cards. Some have less content than the full retail release. If you find this unethical, you can put in your bio that you wouldn’t like to receive offers involving curator copies and they should steer clear, but if you’d like to make sure that you don’t get any you may ignore these traders (there aren’t many) through their barter profiles.
 more info: https://barter.vg/help/1023/    https://partner.steamgames.com/doc/marketing/curators
 
 ### Different game packages 
 
-Some games will have a major discrepancy between game packages, so a game that seems hard to trade for might be easier than you think to get when looking for a different package through the barter search/steamdb example: The Long Dark (147:149) vs. The Long Dark: Survival Edition (168:21) now these are different editions, regular includes the Wintermute DLC so it’s harder to get, survival edition doesn’t include the Wintermute DLC, but is much easier to get.
+Some games will have a major discrepancy in h:w ratio between game packages, so a game that seems hard to trade for, might be easier than you think  when looking for a different package through the barter search/steamdb example: The Long Dark (147:149) vs. The Long Dark: Survival Edition (168:21) now these are different editions, regular includes the Wintermute DLC so it’s harder to get, survival edition doesn’t include the Wintermute DLC, but is much easier to get. This is a common theme with some past humble choice games.
 
 ### Tools
 
 [Augmented Steam](https://augmentedsteam.com/)
+
 Augmented Steam is a highly recommended addon available for edge, chrome and firefox. it provide ITAD sales info and additional links on each game page, filters for better browsing, highlights for owned and wishlisted game, and is full customizable through its options
 
 [Enhanced Barter](https://github.com/Revadike/EnhancedBarter/releases )
+
 Enhanced Barter is a highly recommended userscript applied easily through the [Tampermonkey](https://www.tampermonkey.net/) addon.
 
 [Barter.vg Discord](https://discord.gg/9tAeKEy) 
+
 The Barter.vg Discord is welcome to anybody and will happily help beginners with trading advice, support, and additional information for identifying bad trades, and actively discusses new bundles.
 
 [Steam Group](https://steamcommunity.com/groups/bartervg)
+
 The Barter.vg steam discussion group is available for any concerns with your Barter.vg experience.
 
 [Steam Profile](https://steamcommunity.com/id/bartervg)
+
 Official Barter.vg Steam profile
 
 [Steam Tools & Developers](https://steamcommunity.com/groups/bartervg/discussions/6/)
+
 Additional tools available for Barter.vg
 
 ### tag/notice legend:
+
 ⌫ Revoked or Removed 
+
  Purchase disabled 
+
 Unused Keys Revoked ⌫ 
+
 duplicates ‼ 
+
 $0 Given Away
