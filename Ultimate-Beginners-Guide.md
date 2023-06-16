@@ -24,7 +24,7 @@ Getting familiar with this aspect of Barter.vg will help you enormously to avoid
 
 ## Purchase-disabled Games
 
-The games you should keep a close eye on are purchase-disabled games (marked with "⎚" in your tradables or on the item page). They are games removed, banned, or de-listed from Steam. These are games which are the most likely to be low-balled away from you when you’re just starting out. ITAD doesn’t help with the value for these games, as there is usually a massive discrepancy between their historical low/full retail price, and their current price on the grey key market. 
+The games you should keep a close eye on are purchase-disabled games1 (marked with "⎚" in your tradables or on the item page). They are games removed, banned, or de-listed from Steam. These are games which are the most likely to be low-balled away from you when you’re just starting out. ITAD doesn’t help with the value for these games, as there is usually a massive discrepancy between their historical low/full retail price, and their current price on the grey key market. [Here](https://steam-tracker.com/apps/delisted) is a list of all currently known de-listed games. 
 
 Games such as [Rocket League](https://barter.vg/i/12087/), [F1 2011](https://barter.vg/i/3560/), [F1 2012](https://barter.vg/i/3824/), [Poker Night at the Inventory](https://barter.vg/i/1438/) or [Poker Night 2](https://barter.vg/i/1437/), might seem easy to come by, as they were in lower priced humble bundles, along with low full retail prices/historical lows, but are prime examples of games you could possibly trade for something like God of War 2018 or more, these are games that traders on here will be licking their lips to snatch away from you as they’d be making a pretty penny selling them on the grey market. 
 
@@ -39,11 +39,11 @@ What is the grey market? The grey market is any site that unofficially sells vid
 You can value games however you want, this isn’t here to put you down for however you choose to go forward with this knowledge. It’s simply here to make you aware of all of your options and the hidden values of your unwanted games. A suggestion would be to seek 1:1 trades involving games with similar values across the board when starting out in order to build up your rep, but that’s just a suggestion.
 
 
-## Barter specific tips/ things to look out for
+## Barter specific tips / things to look out for
 
 ### Ways to spot those looking to take advantage of your inexperience
 
-There are signs that you should check for that will help you tell if person you've received an offer from is trading for profit/re-selling your keys on the grey market. On the offer page you'll see "tradables" "wishlist (custom)" (this means it was added on barter and not through steam (sync-api), therefore not genuinely for their own account) and/or "wishlist (extra)" (this means they are finding a copy for their "friend") next to the game(s) they'd like from you, this is a sign that they aren't looking for the game for their own account, checking their library on their barter page will confirm this. More signs are a privated steam profile, an inflated amount of total offers, a ton of outgoing offers, and completed offers in the thousands, but there is no limit to how many steam and barter accounts they could create, so these might not be as applicable. In the case that they check every box you should check the gg.deals prices on the games in the offer, marvel at their gall, decline, then block them. Checking gg.deals is your best bet in irregardless of these signs.
+There are signs that you should check for that will help you tell if person you've received an offer from is trading for profit/re-selling your keys on the grey market. On the offer page you'll see "tradables" "wishlist (custom)" (this means it was added on barter and not through steam (sync-api), therefore not genuinely for their own account) and/or "wishlist (extra)" (this means they are finding a copy for their "friend") next to the game(s) they'd like from you, this is a sign that they aren't looking for the game for their own account, checking their library on their barter page will confirm this. More signs are a privated steam profile, an inflated amount of total offers, a ton of outgoing offers, and completed offers in the thousands, but there is no limit to how many steam and barter accounts they could create, so these might not be as applicable. In the case that they check every box you should check the gg.deals prices on the games in the offer, marvel at their gall, decline, then block them. Checking gg.deals, h:w, and historical lows is your best bet in any case, irregardless of these signs.
 
 ### Humble Bundle gift links
 
@@ -65,11 +65,11 @@ Overviews are bios for other traders addressing their preferred conduct for trad
 
 Key words to CTRL+F on match page for games which are low priced on the grey market: gg.d, gg d, ggd, grey, gray, allkeyshop, keyshop
 
-### Steam/ Steamtrade +rep
+### Steam / Steamtrade +rep
 
 After a completed trade it’s common courtesy to leave a postive review on your fellow trader’s [SteamTrades](https://www.steamtrades.com/) profile such as “+rep great trader". You can include a link to the completed trade if you’d like to, some people appreciate you leaving a +rep comment on their steam profile as well, and include their preference on the completed trade page.
 
-### Activation types/ App packages and their profile feature restriction
+### "Keys" - Activation Types / App Depots Run-down
 
 
 ### Typical Restrictions: 
@@ -83,6 +83,7 @@ no card drops – these games drop no cards, a common restriction for free-to-pl
 
 curator is the only one type that can't be revoked, beta is the most likely to be revoked
 
+![image](https://github.com/bartervg/barter.vg/assets/128450560/5eccfe16-3a89-4131-80b3-2869f27ab3e8)
 
 ### Activation Types:
 
@@ -121,11 +122,7 @@ Free to play games are games that you currently can’t purchase, they provide n
 
 Some games will have a major discrepancy in h:w ratio between game packages, so a game that seems hard to trade for might be easier than you think  when looking for a different package through the barter search/steamdb example: The Long Dark (147:149) vs. The Long Dark: Survival Edition (168:21) now these are different editions, regular includes the Wintermute DLC so it’s harder to get, survival edition doesn’t include the Wintermute DLC, but is much easier to get. This is a common theme with past humble choice games.
 
-### Making a game locked in a trade
 
-The & icon to the left of a game when creating a trade locks any number of games, so the games which are locked and any others are optional, you can tell it's active when it turns green. 
-
-Example: 
 
 ### Tools
 
@@ -152,6 +149,7 @@ Official Barter.vg Steam profile
 [Steam Tools & Developers](https://steamcommunity.com/groups/bartervg/discussions/6/)
 
 Additional tools available for Barter.vg
+
 
 ### tag/notice legend:
 
