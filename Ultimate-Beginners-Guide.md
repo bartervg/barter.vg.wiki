@@ -30,9 +30,9 @@ Games such as [Rocket League](https://barter.vg/i/12087/), [F1 2011](https://bar
 
 ## The Grey key market and gg.deals / allkeyshops
 
-What is the grey market? The grey market is basically any site that unofficially sells video game keys, such as [G2A](https://www.g2a.com/) ![g2a icon](https://bartervg.com/imgs/ico/g2a.png), [Kinguin](https://www.kinguin.net/) ![kinguin icon](https://bartervg.com/imgs/ico/kinguin.png), [Gamivo](https://www.gamivo.com/) ![gamivo icon](https://bartervg.com/imgs/ico/gamivo.png), and [Eneba](https://www.eneba.com/) ![eneba icon](https://bartervg.com/imgs/ico/eneba.png). By unofficial I mean that the sites have no direct relationship with steam/game developers. The keys are re-sold by other people and have no guarantee that they’ll work, as well as the likelihood that you're buying a key acquired through credit card fraud. For instance, a person steals a credit card, that person buys multiple keys from a source, the purchase gets charged back and the thief gets away scot-free having sold those keys on the grey market, passing the charge-back onto the developer of the games initially purchased. There’s no way for me to stop anyone from selling or buying from grey market key sites, this is just a reason behind why indie game developers recommend piracy over buying from grey key markets.
+What is the grey market? The grey market is any site that unofficially sells video game keys, such as  ![g2a icon](https://bartervg.com/imgs/ico/g2a.png)  [G2A](https://www.g2a.com/),  ![kinguin icon](https://bartervg.com/imgs/ico/kinguin.png)  [Kinguin](https://www.kinguin.net/),  ![gamivo icon](https://bartervg.com/imgs/ico/gamivo.png)  [Gamivo](https://www.gamivo.com/), and  ![eneba icon](https://bartervg.com/imgs/ico/eneba.png)  [Eneba](https://www.eneba.com/). By unofficial I mean that the sites have no direct relationship with steam/game developers. The keys are re-sold by other people and have no guarantee that they’ll work, as well as the likelihood that you're buying a key acquired through credit card fraud. For instance, a person steals a credit card, that person buys multiple keys from a source, the purchase gets charged back and the thief gets away scot-free having sold those keys on the grey market, passing the charge-back onto the developer of the games initially purchased. There is no way for me to stop anyone from selling or buying from grey market key sites, this is just a reason behind why indie game developers recommend piracy over buying from grey key markets.
 
-[gg.deals](https://gg.deals/) ![gg.deals icon](https://bartervg.com/imgs/ico/gg.png) and [allkeyshop](https://www.allkeyshop.com/blog/) are similar to [ITAD](https://isthereanydeal.com/), but aggregate unofficial key reselling sites instead of official sellers. They are a good resource to keep track of, especially for de-listed games or humble choice games. Some prices may be far above the usual sale price for a game with little reason. Make sure to check the grey market prices for games involved in a trade before accepting ([Enhanced Barter](https://github.com/Revadike/EnhancedBarter/releases) can help with this), as well as G2A because it typically has higher prices, so resellers use it for profit.
+![gg.deals icon](https://bartervg.com/imgs/ico/gg.png)   [gg.deals](https://gg.deals/) and [allkeyshop](https://www.allkeyshop.com/blog/) are similar to [ITAD](https://isthereanydeal.com/), but aggregate unofficial key reselling sites instead of official sellers. They are a good resource to keep track of, especially for de-listed games or humble choice games. Some prices may be far above the usual sale price for a game with little reason. Make sure to check the grey market prices for games involved in a trade before accepting ([Enhanced Barter](https://github.com/Revadike/EnhancedBarter/releases) can help with this), as well as G2A because it typically has higher prices, so resellers use it for profit.
 
 ## Personally Weighing the Value Systems
 
@@ -43,7 +43,7 @@ You can value games however you want, this isn’t here to put you down for howe
 
 ### Ways to spot those looking to take advantage of your inexperience
 
-There are signs that you should check for that will help you tell if person you've received an offer from is trading for profit/re-selling your keys on the grey market. On the offer page you'll see "wishlist (custom)" (this means it was added on barter and not through steam (sync-api), therefore not genuinely for their own account) or "wishlist (extra)" (this means they are finding a copy for their "friend") next to the game(s) they'd like from you, this is a sign that they aren't looking for the game for their own account, checking their library on their barter page will confirm this. More signs are a privated steam profile, an inflated amount of total offers, a ton of outgoing offers, and completed offers in the thousands, but there is no limit to how many steam and  barter accounts they could create, so these might not be as applicable. In the case that they check every box you should check the gg.deals prices on the games in the offer, marvel at their gall, decline, then block them. Checking gg.deals is your best bet in any case.
+There are signs that you should check for that will help you tell if person you've received an offer from is trading for profit/re-selling your keys on the grey market. On the offer page you'll see "tradables" "wishlist (custom)" (this means it was added on barter and not through steam (sync-api), therefore not genuinely for their own account) and/or "wishlist (extra)" (this means they are finding a copy for their "friend") next to the game(s) they'd like from you, this is a sign that they aren't looking for the game for their own account, checking their library on their barter page will confirm this. More signs are a privated steam profile, an inflated amount of total offers, a ton of outgoing offers, and completed offers in the thousands, but there is no limit to how many steam and barter accounts they could create, so these might not be as applicable. In the case that they check every box you should check the gg.deals prices on the games in the offer, marvel at their gall, decline, then block them. Checking gg.deals is your best bet in irregardless of these signs.
 
 ### Humble Bundle gift links
 
@@ -51,7 +51,7 @@ Don’t trade your Humble Bundle games as humble gift links - [Humble Bundle is 
 
 ### Region Restrictions
 
-Region restricted games are tagged with 🌐. You can see which regions the lock applies to by clicking on the game bundle on its barter game page (under notices), then the ![Steam Gifts icon](https://bartervg.com/imgs/ico/steamgifts.png)SteamGifts link on its bundle page.
+Region restricted games are tagged with 🌐 . You can see which regions the lock applies to by clicking on the game bundle on its barter game page (under notices), then the ![Steam Gifts icon](https://github.com/bartervg/barter.vg/assets/128450560/e5daccea-7327-4f4c-a380-7fe51d9cfdee) SteamGifts link on its bundle page.
 
 Region excluded 🚫 is a game that isn’t included when purchasing that bundle from a certain region.
 
@@ -67,12 +67,10 @@ Key words to CTRL+F on match page for games which are low priced on the grey mar
 
 ### Steam/ Steamtrade +rep
 
-After a successful completed trade by both traders it’s common courtesy to leave a postive review on the trader’s [SteamTrades](https://www.steamtrades.com/) profile such as “+rep great trader". You can include a link to the completed trade if you’d like to, some people appreciate you leaving a +rep comment on their steam profile, and include their preference on the completed trade page.
+After a completed trade it’s common courtesy to leave a postive review on your fellow trader’s [SteamTrades](https://www.steamtrades.com/) profile such as “+rep great trader". You can include a link to the completed trade if you’d like to, some people appreciate you leaving a +rep comment on their steam profile as well, and include their preference on the completed trade page.
 
-### Activation types and their profile feature restriction
+### Activation types/ App packages and their profile feature restriction
 
-Info: https://partner.steamgames.com/doc/features/keys     https://partner.steamgames.com/doc/store/application/packages
-https://partner.steamgames.com/doc/store/testing     https://partner.steamgames.com/doc/marketing/profile
 
 ### Typical Restrictions: 
 
@@ -83,7 +81,7 @@ no achievement showcase - these games can’t be shown on your steam profile’s
 
 no card drops – these games drop no cards, a common restriction for free-to-play games, in place to stop card farmers from getting money from free games.
 
-but as a rule for every activation type
+curator is the only one type that can't be revoked, beta is the most likely to be revoked
 
 
 ### Activation Types:
@@ -125,21 +123,23 @@ Some games will have a major discrepancy in h:w ratio between game packages, so 
 
 ### Making a game locked in a trade
 
-The & icon to the left of a game when creating a trade locks any number of games, so the games which are locked and any others are optional, you can tell it's active when it turns green. Example: 
+The & icon to the left of a game when creating a trade locks any number of games, so the games which are locked and any others are optional, you can tell it's active when it turns green. 
+
+Example: 
 
 ### Tools
 
 [Augmented Steam](https://augmentedsteam.com/)
 
-Augmented Steam is a highly recommended addon available for edge, chrome and firefox. it provide ITAD sales info and additional links on each game page, filters for better browsing, highlights for owned and wishlisted game, and is full customizable through its options
+Augmented Steam is a highly recommended addon available for edge, chrome and firefox. It provides ITAD sales info and additional links on each game page, filters for better browsing, highlights for owned and wishlisted game, and is full customizable through its options menu.
 
 [Enhanced Barter](https://github.com/Revadike/EnhancedBarter/releases)
 
-Enhanced Barter is a highly recommended userscript applied easily through the [Tampermonkey](https://www.tampermonkey.net/) addon. It adds a gg.deals icon ![gg.deals icon](https://bartervg.com/imgs/ico/gg.png) next to every game on a trade page, click on this to easily see the lowest grey market value for the games in a trade without having to leave barter (the price on the left is the current lowest official sale price, and right is the current lowest grey market price). 
+Enhanced Barter is a highly recommended userscript applied easily through the [Tampermonkey](https://www.tampermonkey.net/) add-on. It adds a gg.deals icon ![gg.deals icon](https://bartervg.com/imgs/ico/gg.png) next to every game on a trade page, click on this to easily see the lowest grey market value for the games in a trade without having to leave barter (the price on the left is the current lowest official sale price, and right is the current lowest grey market price). It also comprehensive library sync (DLC support), automated trading, selection invertion, new filter options, and many more features!
 
 [Barter.vg Discord](https://discord.gg/9tAeKEy) 
 
-The Barter.vg Discord is welcome to anybody and will happily help beginners with trading advice, support, and additional information for identifying bad trades, and actively discusses new bundles.
+The Barter.vg Discord is welcome to anybody and will happily help beginners with trading advice, support, additional information for identifying bad trades, and actively discusses new bundles.
 
 [Steam Group](https://steamcommunity.com/groups/bartervg)
 
