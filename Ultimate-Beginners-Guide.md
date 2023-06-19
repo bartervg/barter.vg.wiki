@@ -79,7 +79,7 @@ Some games will have a major discrepancy in h:w ratio between game packages, so 
 
 In the case of Control included in a humble choice bundle, it was a different App Package from retail, not updated in line with retail, or included any of the DLC {this part can be removed, or fleshed out} 
 
-### "Keys" - Activation Types / Packages Run-down
+## "Keys" - Activation Types / Packages Run-down
 
 Developers generate keys for a specific package that they define themself,  
 so when it comes to keys and their types,  
