@@ -110,14 +110,14 @@ Some game bundles lump a certain amount of games into one key, this keys activat
 ### Profile Feature Restrictions
 
 #### No +1 to library  
-These games do not add a game count to your total games on your steam profile, give you exp for adding to your account, or count towards the game collector badges.  
+These games do not add a game count to your total games on your steam profile, give you xp towards account level-up for adding to your account, or count towards the game collector badges.  
 Example: [Barter.vg Barter Page](https://barter.vg/u/a0/l/)  [Barter.vg Steam Profile](https://steamcommunity.com/id/bartervg/)
-
-#### No achievement showcase   
-These games can’t be shown on your Steam profile’s achievement showcase. However, you'll still see the achievements earned when playing a game if they have been added, at the discretion of the dev (not per package).
 
 #### No card drops  
 These games drop no cards, a common restriction for free-to-play games, in place to stop card farmers from getting money from free games. Games with full capability to drop cards might not at discretion of dev.
+
+#### No achievement showcase   
+These games can’t be shown on your Steam profile’s achievement showcase. However, you'll still see the achievements earned when playing a game if they have been added, at the discretion of the dev (not per package).
 
 ### Activation Restrictions
 
@@ -133,7 +133,7 @@ All game packages can be revoked besides curator, however I'd like to expand on 
 
 #### Retail
 
-Retail keys are the standard activation method for games on steam, they are the full public release and can be delivered directly to your steam account by purchasing on the steam store. They provide +1 to Steam profile library, drop cards, and achievements showcase of profile. 
+[Retail](https://partner.steamgames.com/doc/features/keys "Steam Keys Steamworks info") keys are the standard activation method for games on steam, they are the full public release, and they can be delivered directly to your steam account by purchasing on the steam store. Either avenue they are added to your account, they provide +1 to Steam profile library, drop cards, and achievements showcase. They are only available to play after release date. The limit for retail keys provided by steam to a dev to sell off-site (bundles / retailers) is 5,000, and it's up to the discretion of Steam weather or not Steam will provide more to devs on a case-by-case basis
 
 #### Limited
 
@@ -141,20 +141,15 @@ Limited games are low sale games which currently provide no +1, no achievements 
 
 #### Beta 
 
-The Beta packages are just a special type of "CD Key", except that the package is allegedly used for "Beta testing".
-Because developers are limited in how many keys they can generate for a certain package (and they also have a cool-down), smaller indie developers use this package to generate keys that are equally functional to the store package keys and use them as if they were store package keys (for example, they bundle them, they send them out for reviews etc). 
+[Beta](https://partner.steamgames.com/doc/features/keys "Steam Keys Steamworks info") packages are just a special type of "CD Key", except that the package is allegedly used for "Beta testing", Because developers are limited in how many keys they can generate for a certain package ( 2,500 and they also have a cool-down), smaller indie developers use this package to generate keys that are equally functional to the store package keys and use them as if they were store package keys (for example, they bundle them, they send them out for reviews etc). 
 
 Examples:  
 * [A Sceptic's Guide to Magic for Beta Testing](https://steamdb.info/sub/360403/apps/ "SteamDB Info") is actually [A Sceptic's Guide to Magic Retail](https://steamdb.info/app/1074520/subs/ "SteamDB Info")  
 * [Chroma Squad - Beta](https://steamdb.info/sub/30675/apps/ "SteamDB Info") is actually [Chroma Squad Retail](https://steamdb.info/app/251130/ "SteamDB Info")
 
-Major publishers aren't restricted in how many keys they can generate (or the restrictions are much looser), so they use the Beta package as it should be used... as a beta test, that they will revoke after the beta period ends. However, there have been cases of beta play-testers receiving full retail versions of the game after public release.
+Major publishers aren't restricted in how many keys they can generate (or the restrictions are much looser), so they use the Beta package as it should be used... as a beta test, that they will revoke after the beta period ends. However, there have been cases of beta play-testers receiving full retail versions of the game after public release. Beta keys as retail provide a +1 to profile library, cards,  and achievements showcase.{true?}
 
-#### Free 
-
-Free to play games are games that can be claimed for free. They provide no +1 to Steam profile library, no card drops, and no achievements showcase, if you purchased one of these games before they went free to play then these restrictions do not apply. Free games claimed in a give away  
-
-### Packages not activated by key
+### Packages Direct Through Steam / Not Activated by Key 
 
 #### Curator
 
@@ -166,15 +161,41 @@ The curator copies are not delivered as Steam keys; instead, they require direct
 
 This bypasses any need for manual key activation or any chance of you reselling it on the grey market. These activations provide no +1 to your steam library count, no achievements showcase, and drop no cards. Some from 2020 or earlier provide +1 to library. Some have less content than the full retail release. If you find these trades unethical, you can state in your bio that you wouldn’t like to receive offers involving curator copies and they should steer clear, but if you’d like to make sure that you don’t get any you may ignore these traders (there aren’t many) through their Barter profiles.
 
-[More info](https://partner.steamgames.com/doc/marketing/curators "Steamworks Curator Page")
+#### Steam Playtest 
 
-#### Free 
+Steam Playtest(https://partner.steamgames.com/doc/features/playtest "Steam Playtest Steamworks info") is a system in which players receive a “child” appID separate from the main game, so it doesn’t interfere with wishlists, steam keys, or user reviews of the main game. This appID is delivered directly though steam. The sign-up is linked as a button on the main game, the playtester may be added immediately or in a different wave of playtesters. It is at the discretion of the dev if they want to deactivate the app, or experiment with upcoming features. This exists because beta keys have a limit of keys generated, and this function doesn’t.
 
-Free to play games are games that can be claimed for free. They provide no +1 to Steam profile library, no card drops, and no achievements showcase, if you purchased one of these games before they went free to play then these restrictions do not apply. Free games claimed in a give away 
+#### Steam Store Purchases 
+
+Steam Store Purchases are packages delivered directly to your account through steam, there is no way to purchase a game for the purposes of trading, besides maybe steam gifts{can they be added to inventory through steam purchase?] which is stringent and not keys. Paid steam Store Purchases provide +1 to Steam profile library, card drops, and achievements showcase unless limited.
+
+#### Free On Steam 
+
+Free to play games are games that can be claimed for free. They provide no +1 to Steam profile library, no card drops, and no achievements showcase, if you purchased one of these games before they went free to play then these restrictions do not apply. Free games claimed in a giveaway{add more for off site specification too}. 
+
+#### Demos
+
+Demos are provided directly through, might be revoked, or have a content limit i.e. A section of a game / a certain amount of hours of play time. They provide no +1 to Steam profile library, or drops cards, most have no achievements showcase, however, [some](https://steamhunters.com/games?restricted=false&type=demo "Steamhunters list") some do.
 
 #### Free Weekend (Demand)
 
 [Free weekend](https://partner.steamgames.com/doc/marketing/discounts/freeweekends) games are akin to direct Steam store purchase in the sense that they activate directly account your account users have the license removed from their account and can no longer play. With this condition, they provide no +1 to library / profile library, cards, or achievement showcases.
+
+### Devcomp & Press vs. “Dev” & “Review”
+
+#### Devcomp  
+
+[Devcomp](https://partner.steamgames.com/doc/features/keys "Steam Keys Steamworks info") keys are intended for developer use only, they are for internal testing. They are used to provide developers with access to the product if their Steam account is NOT already in your Steamworks partner group, They have little relevance to trading on barter, as they have little content or resemblance to the retail versions of a game. They only generated for a few certain people, and might not need to be generate any at all, with the flexibility of beta keys, you won’t find devcomp keys on Barter. 
+
+#### Press  
+
+Press keys are akin to beta play-testing keys in the sense that they are fellow release state override packages, but these are for the purposes of review by established entities before release, with a press embargo in place it makes these keys difficult to obtain, leak, or talk about publicly. Violating this press embargo could violate an actionable NDA / cause the press keys givers to permanently cut off that reviewer from being sent anymore for future releases. Revoking their exclusive access hampers their ability to put out a review on release date, which would cut the revenue by being late to the party. With all of that, they’ll likely be revoked after release and / or not updated in line with the full retail version of the game. You won’t find press keys on Barter
+
+#### "Dev sourced”  & "Review" keys  
+
+“dev” or “dev sourced” keys being phrased as “sourced by devs” gives the impression that they are attained by having an official relationship with these devs, but they say that "the key activates as "beta', but is actually retail" because these keys are generated as “beta as retail” keys for the purposes of review. However, they receive these keys by emailing devs, with the prospect that they’d like keys for “review” for their audience (with bot Youtube subs / views, videos stolen from other channels, and [Youtube accounts created by template](https://twitter.com/COWCATGames/status/1584101656924655616 "BROK dev Twitter thread"). You activating confirms that they’re being used for a “giveaway” (and they can go always go back for more with a legitimate list of activators as proof) even if any “happen” to land on the grey market, they can say that it wasn’t their fault because they gave it away.
+
+They can’t sell it on the grey market because the devs would know, and revoke them after sale. This decreases their rating as a seller on these markets, and causes them to have to pay out of pocket for any refunds. By completing their trade with you they have successfully converted their un-sellable keys to ones they can sell on the grey market without decreasing their rating by doing so. The devs have no knowledge about their activities, and actual uses of these keys, abusing the trust of smaller indie devs looking for promotion of their game(s). These are what people are really referring to in barter overviews as “dev” / “dev sourced” or “review” keys, misnomers in relation to the official “devcomp” and “press” keys.
 
 ### Tools
 
