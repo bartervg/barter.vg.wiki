@@ -25,7 +25,7 @@ Getting familiar with this aspect of Barter.vg will help you enormously to avoid
 
 The games you should keep a close eye on are purchase-disabled games (marked with "⎚" in your tradables or on the item page). They are games removed, banned, or de-listed from Steam. These are games which are the most likely to be low-balled away from you when you’re just starting out. ITAD doesn’t help with the value for these games, as there is usually a massive discrepancy between their historical low/full retail price, and their current price on the grey key market. [Here](https://steam-tracker.com/apps/delisted) is a list of all currently known de-listed games. Retail-only games might be less valuable on the grey market.
 
-Games such as [Rocket League](https://barter.vg/i/12087/ "Barter.vg Game Page"), [F1 2011](https://barter.vg/i/3560/ "Barter.vg Game Page"), [F1 2012](https://barter.vg/i/3824/ "Barter.vg Game Page"), [Poker Night at the Inventory](https://barter.vg/i/1438/ "Barter.vg Game Page") or [Poker Night 2](https://barter.vg/i/1437/ "Barter.vg Game Page"), might seem easy to come by, as they were in lower priced Humble Bundles, along with low full retail prices/historical lows, but are prime examples of games you could possibly trade for something like [God of War](https://barter.vg/i/161917/) or equally valuable, these are games that traders on here will be eager to snatch away from you as they’d be making a pretty penny selling them on the grey market. 
+Games such as [Rocket League](https://barter.vg/i/12087/ "Barter.vg Game Page"), [F1 2011](https://barter.vg/i/3560/ "Barter.vg Game Page"), [F1 2012](https://barter.vg/i/3824/ "Barter.vg Game Page"), [Poker Night at the Inventory](https://barter.vg/i/1438/ "Barter.vg Game Page") or [Poker Night 2](https://barter.vg/i/1437/ "Barter.vg Game Page"), might seem easy to come by, as they were in lower priced Humble Bundles, along with low full retail prices/historical lows, but are prime examples of games you could possibly trade for something like [God of War](https://barter.vg/i/161917/ "Barter.vg Game Page") or equally valuable, these are games that traders on here will be eager to snatch away from you as they’d be making a pretty penny selling them on the grey market. 
 
 ## The Grey key market and gg.deals / allkeyshops
 
@@ -33,7 +33,7 @@ What is the grey market? The grey market is any site that unofficially sells vid
 
 ![gg.deals icon](https://bartervg.com/imgs/ico/gg.png) [gg.deals](https://gg.deals/) and [allkeyshop](https://www.allkeyshop.com/blog/) are similar to [ITAD](https://isthereanydeal.com/), but aggregate unofficial key reselling sites instead of official sellers. They are a good resource to keep track of, especially for de-listed games or humble choice games. Some prices may be far above the usual sale price for a game with little reason. Make sure to check the grey market prices for games involved in a trade before accepting ([Enhanced Barter](https://github.com/Revadike/EnhancedBarter/releases "Enhanced Barter Github") can help with this), as well as G2A because it typically has higher prices, so resellers use it for profit.
 
-A note to keep in mind is that all these websites use reflinks, meaning that all the clicks will earn them some money by setting a cookie on your browser that will be further used for future purchases from the store you click. While ITAD has this clearly indicated by the ♥ icon next to the stroe, gg.deals' reflinks are hidden behind multiple redirects and invisible even when mouseovering a link.
+A note to keep in mind is that all these websites use reflinks, meaning that each click will earn them some money by setting a cookie on your browser that will be associated with all future purchases from the store you click on. While ITAD has this clearly indicated by the ♥ icon next to the store, gg.deals' reflinks are hidden behind multiple redirects and are invisible even when moving your cursor over a link.
 
 ## Personally Weighing the Value Systems
 
@@ -61,6 +61,7 @@ Don’t trade your Humble Bundle games as humble gift links because [Humble Bund
 
 [Region restricted games](https://help.steampowered.com/en/faqs/view/58D3-B80D-2943-3CC6 "Steam Support Region Restrictions Page") are tagged with 🌐. You can see which regions the lock applies to by clicking on the game bundle on its barter game page (under notices), then the ![Steam Gifts icon](https://github.com/bartervg/barter.vg/assets/128450560/e5daccea-7327-4f4c-a380-7fe51d9cfdee) SteamGifts link on its bundle page. The presence of this icon in trade offers indicates that you should make sure that the keys exchanged can be redeemed in the respective countries of the two parties by checking SteamGifts before any exchange happens. Including your region as specifically as possible through [your barter profile’s](https://barter.vg/u/my) 🌐Region Settings is essential in avoiding any potential disputes.
 
+{examples here and no +1 section, multiple spaces between instead of new lines as spaces don't work with markdown and couldn't find info in documentation i've seen}  
 Example: [PAC-MAN 356](https://barter.vg/i/23029/)     
 [Humble BANDAI NAMCO Bundle 4 Barter.vg page](https://barter.vg/bundle/4889/)      
 [Humble BANDAI NAMCO Bundle 4 SteamGifts page](https://www.steamgifts.com/discussion/6ARbY/humble-bundle-humble-bandai-namco-bundle-4)
@@ -95,8 +96,8 @@ Just a regular key, can also be keys generated for the store package (the one yo
 #### CD Key (Buy Restrict)  
 Keys generated for region-locked packages, also used in boxed copies (because those are usually region-based).
 
-#### What is a [package](https://steamdb.info/faq/#package "SteamDB Package info")?
-A package is a collection of one or more applications and depots that can be sold via Steam or can be granted to users based on the activation of a Steam key. This can be thought of as an SKU or a license.
+#### What is a [Package](https://steamdb.info/faq/#package "SteamDB Package info")?
+A package is a collection of one or more applications and depots that can be sold via Steam or can be granted to users based on the activation of a Steam key. This can be thought of as an SKU or a license. Some game bundles lump a certain amount of games into one key, this keys activate multiple packages.
 
 #### What is an [App](https://steamdb.info/faq/#app "SteamDB App info")?  
 An Application (or App) is the main representation of a product on Steam. An App generally has its own store page, it's own Community Hub, and is what appears in customers' libraries. Each App is represented by a unique ID called an App ID. Generally a single product will not span multiple Applications. Some game bundles lump a certain amount of games into one key, this keys activate multiple packages.
@@ -107,7 +108,7 @@ Some game bundles lump a certain amount of games into one key, this keys activat
 
 ### Restrictions
 
-![v5 resize final](https://github.com/bartervg/barter.vg/assets/128450560/3a589ef4-8db1-4bcf-a0c7-46a38ad20e78)
+![v5 resize final](https://github.com/bartervg/barter.vg/assets/128450560/3d449f4e-9eb0-4be1-9ce8-e8eafa23c77a)
 
 ### Profile Feature Restrictions
 
@@ -165,23 +166,23 @@ This bypasses any need for manual key activation or any chance of you reselling 
 
 #### Steam Playtest 
 
-Steam Playtest(https://partner.steamgames.com/doc/features/playtest "Steam Playtest Steamworks info") is a system in which players receive a “child” appID separate from the main game, so it doesn’t interfere with wishlists, steam keys, or user reviews of the main game. This appID is delivered directly though steam. The sign-up is linked as a button on the main game, the playtester may be added immediately or in a different wave of playtesters. It is at the discretion of the dev if they want to deactivate the app, or experiment with upcoming features. This exists because beta keys have a limit of keys generated, and this function doesn’t.
+[Steam Playtest](https://partner.steamgames.com/doc/features/playtest "Steam Playtest Steamworks info") is a system in which players receive a “child” appID separate from the main game, so it doesn’t interfere with wishlists, steam keys, or user reviews of the main game. This appID is delivered directly though steam. The sign-up is linked as a button on the main game, the playtester may be added immediately or in a different wave of playtesters. It is at the discretion of the dev if they want to deactivate the app, or experiment with upcoming features. This exists because beta keys have a limit of keys generated, and this function does not.
 
 #### Steam Store Purchases 
 
-Steam Store Purchases are packages delivered directly to your account through steam, there is no way to purchase a game for the purposes of trading, besides maybe steam gifts{can they be added to inventory through steam purchase?] which is stringent and not keys. Paid steam Store Purchases provide +1 to Steam profile library, card drops, and achievements showcase unless limited.
+Steam store purchases are packages delivered directly to your account through steam, there is no way to purchase a game for the purposes of trading, besides maybe Steam gifts{can they be added to inventory through steam purchase?}, which is not as seamless as trading trading with keys. Paid Steam store purchases provide +1 to Steam profile library, card drops, and achievements showcase unless limited.
 
 #### Free On Steam 
 
-Free to play games are games that can be claimed for free. They provide no +1 to Steam profile library, no card drops, and no achievements showcase, if you purchased one of these games before they went free to play then these restrictions do not apply. Free games claimed in a giveaway{add more for off site specification too}. 
+Free to play games are games that can be claimed for free. They provide no +1 to Steam profile library, no card drops, and no achievements showcase, if you purchased one of these games before they went free to play then these restrictions do not apply. Free games claimed in a giveaway{please fill in and specify if official key seller giveaway keys have any restrictions too}. 
 
 #### Demos
 
-Demos are provided directly through, might be revoked, or have a content limit i.e. A section of a game / a certain amount of hours of play time. They provide no +1 to Steam profile library, or drops cards, most have no achievements showcase, however, [some](https://steamhunters.com/games?restricted=false&type=demo "Steamhunters list") some do.
+Demos are provided directly through, might be revoked, or have a content limit i.e. A section of a game / a certain amount of hours of play time. They provide no +1 to Steam profile library, or drops cards, most have no achievements showcase, however, [some](https://steamhunters.com/games?restricted=false&type=demo "Steamhunters list") do.
 
 #### Free Weekend (Demand)
 
-[Free weekend](https://partner.steamgames.com/doc/marketing/discounts/freeweekends) games are akin to direct Steam store purchase in the sense that they activate directly account your account users have the license removed from their account and can no longer play. With this condition, they provide no +1 to library / profile library, cards, or achievement showcases.
+[Free weekend](https://partner.steamgames.com/doc/marketing/discounts/freeweekends) games are akin to direct Steam store purchase in the sense that they activate directly account, then users have the license removed from their account, and can no longer play. With this condition, they provide no +1 to library / profile library, cards, or achievement showcases.
 
 ### Devcomp & Press vs. “Dev” & “Review”
 
@@ -191,13 +192,13 @@ Demos are provided directly through, might be revoked, or have a content limit i
 
 #### Press  
 
-Press keys are akin to beta play-testing keys in the sense that they are fellow release state override packages, but these are for the purposes of review by established entities before release, with a press embargo in place it makes these keys difficult to obtain, leak, or talk about publicly. Violating this press embargo could violate an actionable NDA / cause the press keys givers to permanently cut off that reviewer from being sent anymore for future releases. Revoking their exclusive access hampers their ability to put out a review on release date, which would cut the revenue by being late to the party. With all of that, they’ll likely be revoked after release and / or not updated in line with the full retail version of the game. You won’t find press keys on Barter
+Press keys are akin to beta play-testing keys in the sense that they are fellow release state override packages, but these are for the purposes of review by established entities before release, with a press embargo in place it makes these keys difficult to obtain, leak, or talk about publicly. Violating this press embargo could violate an actionable NDA / cause the press keys givers to permanently cut off that reviewer from being sent anymore for future releases. Revoking their exclusive access hampers their ability to put out a review on release date, which would cut their revenue significantly by being late to the party. With all of that, they’ll likely be revoked after release and / or not updated in line with the full retail version of the game. You won’t find press keys on Barter.
 
 #### "Dev sourced”  & "Review" keys  
 
 “dev” or “dev sourced” keys being phrased as “sourced by devs” gives the impression that they are attained by having an official relationship with these devs, but they say that "the key activates as "beta', but is actually retail" because these keys are generated as “beta as retail” keys for the purposes of review. However, they receive these keys by emailing devs, with the prospect that they’d like keys for “review” for their audience (with bot Youtube subs / views, videos stolen from other channels, and [Youtube accounts created by template](https://twitter.com/COWCATGames/status/1584101656924655616 "BROK dev Twitter thread"). You activating confirms that they’re being used for a “giveaway” (and they can go always go back for more with a legitimate list of activators as proof) even if any “happen” to land on the grey market, they can say that it wasn’t their fault because they gave it away.
 
-They can’t sell it on the grey market because the devs would know, and revoke them after sale. This decreases their rating as a seller on these markets, and causes them to have to pay out of pocket for any refunds. By completing their trade with you they have successfully converted their un-sellable keys to ones they can sell on the grey market without decreasing their rating by doing so. The devs have no knowledge about their activities, and actual uses of these keys, abusing the trust of smaller indie devs looking for promotion of their game(s). These are what people are really referring to in barter overviews as “dev” / “dev sourced” or “review” keys, misnomers in relation to the official “devcomp” and “press” keys.
+They can’t sell it on the grey market because the devs would know {how?}, and revoke them after sale. This decreases their rating as a seller on these markets, and causes them to have to pay out of pocket for any refunds. By completing their trade with you they have successfully converted their un-sellable keys to ones they can sell on the grey market without decreasing their rating by doing so. The devs have no knowledge about their activities, and actual uses of these keys, abusing the trust of smaller indie devs looking for promotion of their game(s). These are what people are really referring to in barter overviews as “dev” / “dev sourced” or “review” keys, misnomers in relation to the official “devcomp” and “press” keys.
 
 ### Tools
 
@@ -226,6 +227,7 @@ Official Barter.vg Steam profile
 Additional tools available for Barter.vg
 
 
+{defunct to tag guide in beginner resources? - change / fix / extend / possibly move to starter / t&t instead of included in release}
 ### tag/notice legend:
 
 ⌫ Revoked or Removed 
