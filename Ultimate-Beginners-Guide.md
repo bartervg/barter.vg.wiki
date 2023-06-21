@@ -107,7 +107,7 @@ Some game bundles lump a certain amount of games into one key, this keys activat
 
 ### Restrictions
 
-![v4 v3](https://github.com/bartervg/barter.vg/assets/128450560/e8cff8d5-6f6a-4c5a-82c3-b2a55b11d1e8)
+![v5 final](https://github.com/bartervg/barter.vg/assets/128450560/cf6751e1-0ef1-4535-b978-5942975fa502)
 
 ### Profile Feature Restrictions
 
