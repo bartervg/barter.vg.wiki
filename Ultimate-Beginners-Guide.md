@@ -7,6 +7,7 @@ If you look back and happen to trade a game with a value higher than you previou
 Other beginner resources:
 * [Barter.vg Overview](https://steamcommunity.com/groups/bartervg/discussions/0/1470841715930869014/)  
 * [Barter.vg Frequently Asked Questions](https://barter.vg/#faq)   
+* [Barter.vg Trading Tips and Tradetiquette](https://steamcommunity.com/groups/bartervg/discussions/1/133261370010910256/)
 * [Barter.vg Tag Guide](https://steamcommunity.com/groups/bartervg/discussions/1/133261370013707794/)  
 * [Barter.vg Help Page](https://barter.vg/help/)  
 
