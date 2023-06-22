@@ -204,7 +204,7 @@ Press keys are akin to beta play-testing keys in the sense that they are fellow 
 
 For such traders, the advantage of knowing which users activate these keys (as opposed to selling them directly on the grey market to unknown Steam accounts) lies in the fact that in the eventuality of these keys being revoked, they can "prove" to the devs that they know exactly which key was "given away" to which account, thus the "giveaway" is a legitimate one. The devs can't know that behind this exchange lies a transaction in marketable items or other game keys for reselling purposes. Additionally, in case these keys are revoked and the trader chose to sell them on the grey market instead of pretending to give them away, buyers will complain about the revocation (perhaps even resulting in negative reputation / feedback if the seller refuses to provide a refund). By completing their trade with you they have successfully converted their un-sellable keys to ones they can sell on the grey market without decreasing their rating by doing so. The devs have no knowledge about their activities, and actual uses of these keys, abusing the trust of smaller indie devs looking for promotion of their game(s).
 
-### Tools
+## Tools
 
 [Augmented Steam](https://augmentedsteam.com/)
 
@@ -231,7 +231,7 @@ Official Barter.vg Steam profile
 Additional tools available for Barter.vg
 
 
-### Common Barter tags and symbols
+## Common Barter tags and symbols
 
 Icon | Meaning
 :- | :-
