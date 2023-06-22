@@ -8,7 +8,7 @@
     * [Barter specific tips / things to look out for](https://github.com/bartervg/barter.vg/wiki/Ultimate-Beginners-Guide#barter-specific-tips--things-to-look-out-for)
     * ["Keys" - activation types / packages run-down](https://github.com/bartervg/barter.vg/wiki/Ultimate-Beginners-Guide#keys---activation-types--packages-run-down)
     * [Tools](https://github.com/bartervg/barter.vg/wiki/Ultimate-Beginners-Guide#tools)
-  * [Common Barter tags and symbols](https://github.com/bartervg/barter.vg/wiki/Ultimate-Beginners-Guide#common-barter-tags-and-symbols)
+  * [Common Barter tags and symbols](https://github.com/bartervg/barter.vg/wiki/Common-Barter-tags-and-symbols)
 
 # Barter API
  * [Getting started](/bartervg/barter.vg/wiki/Getting-started)
