@@ -1,5 +1,14 @@
 # Ultimate Beginners Guide
- * [Ultimate Beginners Guide](/bartervg/barter.vg/wiki/Ultimate-Beginners-Guide)
+  * [Ultimate Beginners Guide](/bartervg/barter.vg/wiki/Ultimate-Beginners-Guide)
+    * [Have:Want (h:w) or Tradable:Wishlist (t:w) ratio](https://github.com/bartervg/barter.vg/wiki/Ultimate-Beginners-Guide#havewant-hw-or-tradablewishlist-tw-ratio)
+    * [IsThereAnyDeal (ITAD) / SteamDB historical lows](https://github.com/bartervg/barter.vg/wiki/Ultimate-Beginners-Guide#isthereanydeal-itad--steamdb-historical-lows)
+    * [Purchase-disabled games](https://github.com/bartervg/barter.vg/wiki/Ultimate-Beginners-Guide#purchase-disabled-games)
+    * [The grey key market and gg.deals / allkeyshops](https://github.com/bartervg/barter.vg/wiki/Ultimate-Beginners-Guide#the-grey-key-market-and-ggdeals--allkeyshops)
+    * [Personally weighing the value systems](https://github.com/bartervg/barter.vg/wiki/Ultimate-Beginners-Guide#personally-weighing-the-value-systems)
+    * [Barter specific tips / things to look out for](https://github.com/bartervg/barter.vg/wiki/Ultimate-Beginners-Guide#barter-specific-tips--things-to-look-out-for)
+    * ["Keys" - activation types / packages run-down](https://github.com/bartervg/barter.vg/wiki/Ultimate-Beginners-Guide#keys---activation-types--packages-run-down)
+    * [Tools](https://github.com/bartervg/barter.vg/wiki/Ultimate-Beginners-Guide#tools)
+  * [Common Barter tags and symbols](https://github.com/bartervg/barter.vg/wiki/Ultimate-Beginners-Guide#common-barter-tags-and-symbols)
 
 # Barter API
  * [Getting started](/bartervg/barter.vg/wiki/Getting-started)
