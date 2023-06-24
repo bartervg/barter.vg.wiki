@@ -1,0 +1,50 @@
+## Beginners Guide TL;DR
+
+Just because you don’t want a game doesn’t mean you can’t capitalize on how other people value it.
+
+### Personally weighing the value systems
+Checking gg.deals for key prices on the grey market
+
+### Have:Want (h:w) or Tradable:Wishlist (t:w) ratio
+
+Have ⇄ : Want ★ ratio is the numbers of traders who have this item available to trade in ratio to the number of traders who have it wishlisted. You can sort your [wishlist tab by highest haves](https://barter.vg/u/my/w/f/?filter=0,8,0,0) for the easy games you could start getting with your easy to get games. Keep a close eye on past or recent [Humble Choice](https://barter.vg/bundles/3/161/ "Barter.vg All Humble Choice Bundles Page") and other [recent bundles](https://barter.vg/bundles/).
+
+### Purchase-disabled games
+Purchase-disabled games (marked with "⎚" in your tradables or on the item page) are probably the most important thing to notice when you're starting out. They are games removed, banned, or de-listed from Steam. [Here](https://steam-tracker.com/apps/delisted) is a list of all currently known de-listed games. Some traders on here will be eager to low-ball them away from you when you're starting out in order to gain a profit by selling it on the grey market. Games such as [Rocket League](https://barter.vg/i/12087/ "Barter.vg Game Page"), [F1 2011](https://barter.vg/i/3560/ "Barter.vg Game Page"), [F1 2012](https://barter.vg/i/3824/ "Barter.vg Game Page"), [Poker Night at the Inventory](https://barter.vg/i/1438/ "Barter.vg Game Page") or [Poker Night 2](https://barter.vg/i/1437/ "Barter.vg Game Page") are a few previously easily obtainable games that you could trade for [God of War](https://barter.vg/i/161917/ "Barter.vg Game Page") or something of more equal / more value.
+
+### The grey key market
+What is the grey market? The grey market is any site that unofficially sells video game keys, such as  ![g2a icon](https://bartervg.com/imgs/ico/g2a.png)  [G2A](https://www.g2a.com/),  ![kinguin icon](https://bartervg.com/imgs/ico/kinguin.png)  [Kinguin](https://www.kinguin.net/),  ![gamivo icon](https://bartervg.com/imgs/ico/gamivo.png)  [Gamivo](https://www.gamivo.com/), and  ![eneba icon](https://bartervg.com/imgs/ico/eneba.png)  [Eneba](https://www.eneba.com/). "Unofficial" is used here in the sense that the sites have no direct relationship with Steam/game developers. The keys are re-sold by other people and have no guarantee that they’ll work. Indie game developers in particular recommend piracy over buying from grey key markets because credit card fraudsters use it to sell games on in order to get out with money before the purchase gets charged back, the devs have to pay out of pocket for these charge-backs.
+
+### gg.deals / allkeyshops
+![gg.deals icon](https://bartervg.com/imgs/ico/gg.png) [gg.deals](https://gg.deals/) and [allkeyshop](https://www.allkeyshop.com/blog/) are similar to [ITAD](https://isthereanydeal.com/), but aggregate unofficial key reselling sites instead of official sellers. They are a good resource to keep track of, especially for de-listed games or humble choice games. Some prices may be far above the usual sale price for a game with little reason. Make sure to check the grey market prices for games involved in a trade before accepting ([Enhanced Barter](https://github.com/Revadike/EnhancedBarter/releases "Enhanced Barter Github") can help with this), and especially G2A among them because it typically has higher prices, so resellers use it for profit.  
+
+all these websites use reflinks, meaning that each click will earn them some money. This is done by setting a cookie on your browser that will be associated with all future purchases from the store you click on. While ITAD has this clearly indicated by the ♥ icon next to the store, gg.deals' reflinks are hidden behind multiple redirects, and are invisible even when moving your cursor over a link.
+
+### IsThereAnyDeal (ITAD) / SteamDB historical lows
+
+[IsThereAnyDeal](https://isthereanydeal.com/) is a website that lists the historically lowest sale price of a video game across multiple official key sources. At the bottom of each Barter game page, there is a button that links to the corresponding ITAD page for that item ( ![ITAD bottom of game page icon](https://bartervg.com/imgs/ico/itad.png) or ![ITAD trade icon](https://bartervg.com/imgs/ico/itad2.png)
+ );  on the same page, you can also click on the "ITAD" link from the game details section (on the right side of "Retail Price").
+
+The ITAD price chart tab will show you how recently the game has been on sale, as well as whether the lowest price is erroneously significantly lower than the avg. sale price.  
+
+[SteamDB](https://steamdb.info/) can show you the historical low of a game on Steam (SteamDB indexes only Steam games). Games without a sale in a long time are something to take notice of and may correspond with a higher grey market price than the historical low.
+
+### Personally weighing the value systems
+
+You can value games however you want, this isn’t here to put you down for however you choose to go forward with this knowledge. It’s simply here to make you aware of all of your options and the hidden values of your unwanted games. Some people value based solely on grey market prices and possibly h:w as well, however it may be unclear at to how many people you use it to value their games, because a minority of people included it in their overview. A suggestion would be to seek 1:1 trades involving games with similar values across the board when starting out in order to build up your rep, but that’s just a suggestion. How you feel coming out of a trade is what matters most at the end of the day.
+
+### Important things to note
+* Steam Gift games are typically more valuable than keys because the certainty that they work, and in most case you can't purchase a game directly to your inventory anymore.
+* It's highly recommended NOT to trade you Humble Bundle games as gift links because they are more ideal for resellers to sell on the grey market (they can be checked to ensure that they haven't been activated yet, in a way that keys can't), and them being sold on the grey market can be tracked back to you, then possibly lead to your Humble Bundle account being [deactivated](https://steamcommunity.com/groups/bartervg/discussions/0/2567564692472467707/ "Barter.vg Steam Community Post")(possibly taking all your keys with them, and stopping you from purchasing anymore bundles with a new account)
+* "Dev" or "Dev Sourced" keys are typically obtain by traders approaching devs by email as the owner of a "reputable" Youtube channel interested in copies or a game, they can't directly sell these on the grey market because the devs would revoke them and they would have to refund the purchase or  which they turn around to trade with 
+* Overviews state a trader's preferred conduct, any values they use when deciding to accept an offer, or act as a general bio.
+* It's recommended to leave a positive rep on your trading partner's [SteamTrades](https://www.steamtrades.com/) profile as a successful trade
+* Signs that your trading partner is looking to profit/re-sell your keys on the grey market: On the offer page you might see collection indicators such as "tradable", "wishlist (custom)"(the game isn't from their Steam wishlist, it's from their Barter wishlist), and/or "wishlist (extra)" (games is for a "friend"). Another sign is a private Steam profile / 0 games in their Barter library. Checking all values will help you in all trades regardless of these signs.
+* Some games will have a major discrepancy in h:w ratio between different game packages / editions, so a game that seems hard to trade for might be easier than you think when looking for a different package through the Barter game page's ⚯ Related tab, This is a common theme with past Humble Choice games. Avoid [Control](https://barter.vg/i/72918/) featured in [March 2021 Humble Choice](https://barter.vg/bundle/5365/) it doesn't have all the DLC of the normal version, and isn't as updated.
+* [Region restricted games](https://help.steampowered.com/en/faqs/view/58D3-B80D-2943-3CC6 "Steam Support Region Restrictions Page") are tagged with 🌐. You can see which regions the lock applies to by clicking on the game bundle on its Barter game page (under Notices), then the ![Steam Gifts icon](https://github.com/bartervg/barter.vg/assets/128450560/e5daccea-7327-4f4c-a380-7fe51d9cfdee) SteamGifts link on its bundle page. Check Steamgifts to make sure a trade will work between both parties in a trade. Setting your region as specifically as possible through [your Barter profile’s](https://barter.vg/u/my) 🌐Region Settings is essential in avoiding any potential disputes.\
+* Region excluded 🚫 is a game that isn’t included when purchasing that bundle from a certain region. 
+
+
+
+
+
