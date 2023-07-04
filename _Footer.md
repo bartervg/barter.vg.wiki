@@ -1,5 +1,6 @@
  * [Ultimate Beginners Guide for Trading on Barter](/bartervg/barter.vg/wiki/Ultimate-Beginners-Guide)
  * [Beginners Guide TL;DR version](https://github.com/bartervg/barter.vg/wiki/Beginners-Guide-TL;DR-version)
+ * [Extensive FAQ](https://github.com/bartervg/barter.vg/wiki/Extensive-FAQ)
  * [Common Barter tags and symbols](https://github.com/bartervg/barter.vg/wiki/Common-Barter-tags-and-symbols)
  * [Tips & Tricks](https://github.com/bartervg/barter.vg/wiki/Tips-&-Tricks)
  * [Steam Group](https://steamcommunity.com/groups/bartervg)
