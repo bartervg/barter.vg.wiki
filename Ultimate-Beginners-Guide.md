@@ -20,7 +20,7 @@ Getting familiar with this aspect of Barter.vg will help you enormously to avoid
 
 The games you should keep a close eye on are purchase-disabled games (marked with "⎚" in your tradables or on the item page). They are games removed, banned, or de-listed from Steam. These are games which are the most likely to be low-balled away from you when you’re just starting out. ITAD doesn’t help with the value for these games, as there is usually a massive discrepancy between their historical low/full retail price, and their current price on the grey key market. [Here](https://steam-tracker.com/apps/delisted) is a list of all currently known de-listed games. Retail-only games might be less valuable on the grey market.
 
-Games such as [Rocket League](https://barter.vg/i/12087/ "Barter.vg Game Page"), [F1 2011](https://barter.vg/i/3560/ "Barter.vg Game Page"), [F1 2012](https://barter.vg/i/3824/ "Barter.vg Game Page"), [Poker Night at the Inventory](https://barter.vg/i/1438/ "Barter.vg Game Page") or [Poker Night 2](https://barter.vg/i/1437/ "Barter.vg Game Page") might seem easy to come by, as they were in lower priced Humble Bundles, along with low full retail prices/historical lows, but are prime examples of games you could possibly trade for [God of War](https://barter.vg/i/161917/ "Barter.vg Game Page") or something of equally valuable. These are games that some traders on Barter will be eager to snatch away from you as they’d be making a pretty penny selling them on the grey market. 
+Games such as [Rocket League](https://barter.vg/i/12087/ "Barter.vg Game Page"), [F1 2011](https://barter.vg/i/3560/ "Barter.vg Game Page"), [F1 2012](https://barter.vg/i/3824/ "Barter.vg Game Page"), [Poker Night at the Inventory](https://barter.vg/i/1438/ "Barter.vg Game Page") or [Poker Night 2](https://barter.vg/i/1437/ "Barter.vg Game Page") might seem easy to come by, as they were in lower priced Humble Bundles, along with low full retail prices/historical lows, but are prime examples of games you could possibly trade for [God of War](https://barter.vg/i/161917/ "Barter.vg Game Page") or something of equal valu. These are games that some traders on Barter will be eager to snatch away from you as they’d be making a pretty penny selling them on the grey market. 
 
 ## The grey key market and gg.deals / allkeyshops
 
@@ -115,7 +115,6 @@ Depot is a logical grouping of files which are all delivered to a customer as a 
 
 #### No +1 to library  
 These games do not add a game count to your total games on your Steam profile, give you xp towards account level-up when added to your account, or count towards the game collector badges.  
-Example: [Barter.vg Barter Page](https://barter.vg/u/a0/l/)&nbsp;&nbsp;&nbsp;[Barter.vg Steam Profile](https://steamcommunity.com/id/bartervg/)
 
 #### No card drops  
 These games drop no cards, a common restriction for free-to-play games, in place to stop card farmers from earning money from selling these cards on the Steam market. Among the games for which the devs do enable card drops, only some will actually drop cards, depending on Valve's algorithms. 
