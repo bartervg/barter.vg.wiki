@@ -39,6 +39,12 @@ The ITAD price chart tab will show you how recently the game has been on sale, a
 
 [SteamDB](https://steamdb.info/) can show you the historical low of a game on Steam (SteamDB indexes only Steam games). Games without a sale in a long time are something to take notice of and may correspond with a higher grey market price than the historical low.
 
+### Additional values people may use 
+
+#### Bundled vs. Un-bundled 
+
+#### Number of time bundled
+
 ## Personally weighing the value systems
 
 You can value games however you want, this isn’t here to put you down for however you choose to go forward with this knowledge. It’s simply here to make you aware of all of your options and the hidden values of your unwanted games. Some people value based solely on grey market prices and possibly h:w as well, however it may be unclear at to how many people you use it to value their games, because a minority of people included it in their overview. A suggestion would be to seek 1:1 trades involving games with similar values across the board when starting out in order to build up your rep, but that’s just a suggestion. How you feel coming out of a trade is what matters most at the end of the day.
