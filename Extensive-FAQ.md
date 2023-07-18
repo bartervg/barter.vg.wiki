@@ -3,19 +3,25 @@
 
 To add a single game go to the game's Barter game page, press the tradable button under the cover art and game trailer.
 
-To add a list of games go to your ⇄ [Tradable tab](https://barter.vg/u/my/t/) and click on the ✐ [Edit tab](https://barter.vg/u/my/t/e/) to the right of the ≈Export tab then put in a list of games, each on a new line,
-*
-
+To add a list of games go to your ⇄ [Tradable tab](https://barter.vg/u/my/t/) and click on the ✐ [Edit tab](https://barter.vg/u/my/t/e/) to the right of the ≈Export tab then put in a list of games, each on a new line, add, then you can tag the collection as being from a specific source, or go through and select a group to tag through the tag menu
 
 #### How do i create an offer?
+
+click on the create an offer button from the matches page (under a trader's list) or on their page, add the game(s) from each of your lists, set the number of games from each side, set an expire time then send 
+
 #### How do i counter an offer?
+
+next to the decline button, press the counter offer, set the games from each list, number of games from each side, set an expire time, and send
 
 ### What are values others / i can go by?
 
+#### have:want / tradable:wishlist
 
-#### h:w 
+on a game's barter page, the number of traders who have a game is on the left (colored blue), and number of people who have it wishlisted is on the right (in reddish orange), games with high tradables and low wishlist are typically easier to trade for 
 
 #### grey key market / ggdeals
+
+the grey key market
 
 #### itad
 
