@@ -83,7 +83,7 @@ Region excluded 🚫 is a game that isn’t included when purchasing that bundle
 
 Overviews are bios for other traders addressing their preferred conduct for trading (waiting for their trading partner to be online and say that they’re ready, or dropping keys after you have added each other as friends), their approach to trading, and how they value trades; such as caring solely about a value, a mix of a few, and/or any values they disregard. Most people leave their overview blank, so it’s best to approach however you think is reasonable for a trade between the two of you. After a trade is accepted, let them know that you’d like go first if you’re unsure about your key working for any reason (you’ll have to go first if you’re just starting out anyway), then wait for them to tell you that they’re ready for a trade after you add each other as friends.
 
-### Steam / Steamtrade +rep
+### Steam / SteamTrades +rep
 
 After a completed trade it’s common courtesy to leave a positive review on your fellow trader’s [SteamTrades](https://www.steamtrades.com/) profile such as “+rep great trader". You can include a link to the completed trade if you’d like to, some people appreciate you leaving a +rep comment on their Steam profile as well. To see what they expect you to do, just check "Next Step" on the offer page, after you complete it (this can be found right above the comments section).
 
