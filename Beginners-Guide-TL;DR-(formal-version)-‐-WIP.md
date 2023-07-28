@@ -1,5 +1,20 @@
 ## Beginners Guide TL;DR
 
+### Common trading etiquette
+- it's customary for accounts that are new on Barter.vg or for those that have few completed trade offers to send their keys first
+- keys are to be exchanged only through Steam chat (or in agreed-upon circumstances, on Discord); offer comments are public, therefore pasting the keys there might result in someone else redeeming them
+- aim to make contact with the other trader first, before sending them your keys; a short greeting message and asking for consent that the other party is still willing to do the trade and available to do so can help you avoid cases in which you'd reveal your keys without receiving anything in return
+- always make sure that the exchange involves keys redeemable in the region of the other trader; when you are unsure about this, discuss it with them first or ask for assistance on [Barter.vg's Discord server](https://discord.gg/z2ycvcTD)
+
+### How to value your games
+
+There are no set rules for valuing games on Barter. However, most traders will use a system based on the prices from the [unofficial retail shops](https://github.com/bartervg/barter.vg/wiki/Ultimate-Beginners-Guide#the-grey-key-market-and-ggdeals--allkeyshops) indexed by websites such as [gg.deals](https://gg.deals/) or [allkeyshop](https://www.allkeyshop.com/blog/), and sometimes mixed with a [H:W ratio](https://github.com/bartervg/barter.vg/wiki/Ultimate-Beginners-Guide-(informal-defunct-version)#havewant-hw-or-tradablewishlist-tw-ratio), past bundle history (bundle occurrences, mass giveaways etc.).
+
+---
+
+
+
+
 Just because you don’t want a game doesn’t mean you can’t capitalize on how other people value it. Some people value based solely on grey market prices and possibly h:w as well, however it may be unclear at to how many people you use it to value their games, because a minority of people included it in their overview. 
 
 ### Have:Want (h:w) or Tradable:Wishlist (t:w) ratio
