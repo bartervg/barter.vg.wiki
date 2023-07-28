@@ -1,5 +1,4 @@
- * [Ultimate Beginners Guide (formal version)](https://github.com/bartervg/barter.vg/wiki/Ultimate-Beginners-Guide-(formal-version))
- * [Ultimate Beginners Guide (informal defunct version)](https://github.com/bartervg/barter.vg/wiki/Ultimate-Beginners-Guide-(informal-defunct-version))
+ * [Ultimate Beginners Guide](https://github.com/bartervg/barter.vg/wiki/Ultimate-Beginners-Guide)
  * [Beginners Guide TL;DR version (formal version)](https://github.com/bartervg/barter.vg/wiki/Beginners-Guide-TL;DR-(formal-version))
  * [Beginners Guide TL;DR version (informal defunct version)](https://github.com/bartervg/barter.vg/wiki/Beginners-Guide-TL;DR-version)
  * [Extensive FAQ](https://github.com/bartervg/barter.vg/wiki/Extensive-FAQ)
