@@ -1,6 +1,7 @@
 Extensive FAQ
 
-#### How do i add games to my tradables? 
+
+#### How do i add games to my Tradables? 
 
 To add a single game, go to the game's Barter.vg game page, press the tradable button under the cover art and game trailer.
 
@@ -8,11 +9,11 @@ To add a list of games go to your ⇄ [Tradable tab](https://barter.vg/u/my/t/) 
 
 #### How do i create an offer?
 
-Click on the create an offer button from the matches page (under a trader's list) or on their page, add the game(s) from each of your lists, set the number of games from each side, set an expire time then send 
+Click on the create an offer button from the matches page (under a trader's list) or on their page, add the game(s) from each of your lists, set the number of games from each side, set an expire time, then press the "Send offer" button
 
 #### How do i counter an offer?
 
-Next to the decline button, press the counter offer button, set the games from each list, number of games from each side, set an expire time, and send
+Next to the decline button, press the counter offer button, under the selected game set [#of selected] , number of games from each side, set an expire time, and then press the "Send offer" button
 
 #### How do i give a trader a positive or negative reputation on SteamTrades?
 
@@ -42,13 +43,12 @@ You may copy and paste a game's a game's name to the gg.deals search bar and fin
 
 #### How do i install and use Enhanced Barter? 
 
-Install [Tampermonkey](https://www.tampermonkey.net/) through your preferred browser's add-on store, then [Enhanced Barter](https://github.com/Revadike/EnhancedBarter)  
+Install [Tampermonkey](https://www.tampermonkey.net/ "Tampermonkey Website") through your preferred browser's add-on store, then [Enhanced Barter](https://github.com/Revadike/EnhancedBarter/releases "Enhanced Barter's github ) download the .js file from the release page 
 *Tampermonkey and gg.deals have no official relationships with Barter.vg 
 
 #### itad
 
-to see a game's historical low / price history
-![image](https://github.com/bartervg/barter.vg/assets/128450560/00bf1f6a-8d21-4613-a1bd-78f80bde98a8)
+to see a game's historical low / price history![image](https://github.com/bartervg/barter.vg/assets/128450560/00bf1f6a-8d21-4613-a1bd-78f80bde98a8)
 press the ![ITAD Offer Page button](https://github.com/bartervg/barter.vg/assets/128450560/00bf1f6a-8d21-4613-a1bd-78f80bde98a8) button under a game's 
 
 #### How can I ignore someone?
@@ -60,11 +60,3 @@ To un-ignore / un-block them press the - Remove the ignore button.
 wishlist (custom) = the item was added to the user's collection directly from the Barter page (manually, as opposed to the automatic "sync-api" of their wishlist from their Steam profile)
 wishlist (extra) = the user already has this item in their library / tradable, but wishes for one extra copy
 
-#### On the offer page, what is the difference between ">", "!>", "►"
-> = the other trader viewed your offer (opened it)
-!> = = the other trader viewed your offer and accepted it, and it's your turn to act (either exchanging keys, or changing the status to completed)
-► = the other trader did not view your offer yet (did not open it yet)
-
-
-#### What does "★ proposed" mean?
-"★ proposed" indicates a multi-user offer that was proposed to you. All users that have at least 1 offered game in their WL, or at least one requested game in their tradables can see this offer. The number next to ★ represents the number of wishlisted items that you are offered
