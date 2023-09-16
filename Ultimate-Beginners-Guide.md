@@ -2,7 +2,7 @@
 
 Welcome to Barter.vg! Trading your unwanted leftover bundle keys for games is a lot of fun! This guide isn’t here to harsh that buzz, and overwhelm you. This guide just goes through a few value systems that might help you reach the most ideal trade for you, skipping the ocean of inexperienced trades you’d look back at in cringe. The biggest thing to note is that just because you don’t want a game doesn’t mean you can’t capitalize on how other people value it. 
 
-If you look back and happen to trade a game with a value higher than you previously thought for one that was lower than you previously thought, don’t worry! It’s somewhat of a rite of passage that everyone goes through on Barter, hopefully this guide cuts through the necessity of those trades and delivers insider knowledge about the ways many traders will likely use against you when you’re just starting out. This information overload is somewhat of a stopgap between taking away your freedom to trade with anyone and flagging/disallowing traders from trading with new traders.
+If you look back and happen to trade a game with a value higher than you previously thought for one that was lower than you previously thought, don’t worry! It’s somewhat of a rite of passage that everyone goes through on Barter, hopefully this guide cuts through the necessity of those trades and delivers insider knowledge that traders will likely use against you when you’re just starting out. This information overload is somewhat of a stopgap between taking away your freedom to trade with anyone and flagging/disallowing traders from trading with new traders.
 
 Other beginner resources:
 * [Barter.vg Overview](https://steamcommunity.com/groups/bartervg/discussions/0/1470841715930869014/)  
@@ -12,9 +12,9 @@ Other beginner resources:
 
 ## Have:Want (h:w) or Tradable:Wishlist (t:w) ratio
 
-Have ⇄ : Want ★ ratio is the number of different traders who have a game available to trade on Barter.vg, in ratio to the number of people that want it / have it wishlisted. High tradable low wishlisted games are easier to come by and would be ideal to trade for high tradable games you might have, you can do this by looking at your [wishlist tab by highest haves](https://barter.vg/u/my/w/f/?filter=0,8,0,0). 
+Have ⇄ : Want ★ ratio is the number of different traders who have a game available to trade on Barter.vg, in ratio to the number of traders who want it / have it wishlisted. High tradable, low wishlisted games are easier to come by and would be ideal to trade for your games of the same caliber, you can do this by looking at your [wishlist tab by highest haves](https://barter.vg/u/my/w/f/?filter=0,8,0,0). 
 
-Getting familiar with this aspect of Barter.vg will help you enormously to avoid falling for a regrettable offer that someone looking to take advantage of your lack of experience will send you. Keep a close eye on past or recent [Humble Choice](https://barter.vg/bundles/3/161/ "Barter.vg All Humble Choice Bundles Page") games, as the number of tradables will explode at the start of every month, with grey market prices dipping as low as 30 or 40 cents, and copies available on Barter.vg inflating to as many as 200-500. Other [recent bundles](https://barter.vg/bundles/) would be good to keep an eye on, but they don’t have nearly the same fluctuation in value that accompanies Humble Choice games.
+Getting familiar with this aspect of Barter.vg will help you enormously to avoid falling for an offer that someone looking to take advantage of your lack of experience will send you. Keep a close eye on past or recent [Humble Choice](https://barter.vg/bundles/3/161/ "Barter.vg All Humble Choice Bundles Page") games, as the number of tradables will explode at the start of every month, with grey market prices dipping as low as 30 or 40 cents, and copies available on Barter.vg inflating to as many as 200-500. Other [recent bundles](https://barter.vg/bundles/) would be good to keep an eye on, but they don’t have nearly the same fluctuation in value that accompanies Humble Choice games.
 
 ## Purchase-disabled games
 
@@ -41,13 +41,17 @@ The ITAD price chart tab will show you how recently the game has been on sale, a
 
 ### Additional values people may use 
 
+#### Number of time bundled
+
+You can find the number of times bundled under a game's thumbnail as a grey number and * to the right of the H:W, to get a more in-depth view which bundles you can go on the game page
+
 #### Bundled vs. Un-bundled 
 
-#### Number of time bundled
+With the supply of keys on barter largely relying on bundles, Un-bundled games will typically have as few as 1-10 copies available to trade for , and the traders with these copies available will likely want more value because of how unavailable they are. The ratio that that will look for go to as many as x1.5-x2+
 
 ## Personally weighing the value systems
 
-You can value games however you want, this isn’t here to put you down for however you choose to go forward with this knowledge. It’s simply here to make you aware of all of your options and the hidden values of your unwanted games. Some people value based solely on grey market prices and possibly h:w as well, however it may be unclear at to how many people you use it to value their games, because a minority of people included it in their overview. A suggestion would be to seek 1:1 trades involving games with similar values across the board when starting out in order to build up your rep, but that’s just a suggestion. How you feel coming out of a trade is what matters most at the end of the day.
+You can value games however you want, this isn’t here to put you down for however you choose to go forward with this knowledge. It’s simply here to make you aware of all of your options and the hidden values of your unwanted games. Some people value based solely on grey market prices and possibly h:w as well, however it may be unclear at to how many people use it to value their games, because a minority of people included it in their overview. A suggestion would be to seek 1:1 trades involving games with similar values across the board when starting out in order to build up your rep, but that’s just a suggestion. How you feel coming out of a trade is what matters most at the end of the day.
 
 ## Barter specific tips / things to look out for
 
@@ -85,7 +89,9 @@ Overviews are bios for other traders addressing their preferred conduct for trad
 
 ### Steam / SteamTrades +rep
 
-After a completed trade it’s common courtesy to leave a positive review on your fellow trader’s [SteamTrades](https://www.steamtrades.com/) profile such as “+rep great trader". You can include a link to the completed trade if you’d like to, some people appreciate you leaving a +rep comment on their Steam profile as well. To see what they expect you to do, just check "Next Step" on the offer page, after you complete it (this can be found right above the comments section).
+After a completed trade it’s common courtesy to leave a positive review on your fellow trader’s [SteamTrades](https://www.steamtrades.com/) profile such as “+rep great trader". You can include a link to the completed trade if you’d like to, some people appreciate you leaving a +rep comment on their Steam profile as well*. To see what they expect you to do, just check "Next Step" on the offer page, after you complete it (this can be found right above the comments section).
+
+*Steam has banned/restricted people for use of key terms such as buying/selling
 
 ### Different game packages 
 
