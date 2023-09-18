@@ -41,17 +41,19 @@ The ITAD price chart tab will show you how recently the game has been on sale, a
 
 ### Additional values people may use 
 
-#### Number of time bundled
+#### Number of times bundled
 
-You can find the number of times bundled under a game's thumbnail as a grey number and * to the right of the H:W, to get a more in-depth view which bundles you can go on the game page
+You can find the number of times a game was bundle under a game's thumbnail as a grey number and * to the right of the H:W. Hovering with the mouse on this value will show you in which bundles this item was featured:
 
-#### Bundled vs. Un-bundled 
+![](https://i.imgur.com/SLcGtNy.png)
 
-With the supply of keys on barter largely relying on bundles, Un-bundled games will typically have as few as 1-10 copies available to trade for , and the traders with these copies available will likely want more value because of how unavailable they are. The ratio that that will look for go to as many as x1.5-x2+
+#### Bundled vs. unbundled 
+
+With the supply of keys on Barter largely relying on bundles, unbundled games will typically have relatively few tradables available (usually less than 10). The traders that have copies available will likely want more value because of their rarity.
 
 ## Personally weighing the value systems
 
-You can value games however you want, this isn’t here to put you down for however you choose to go forward with this knowledge. It’s simply here to make you aware of all of your options and the hidden values of your unwanted games. Some people value based solely on grey market prices and possibly h:w as well, however it may be unclear at to how many people use it to value their games, because a minority of people included it in their overview. A suggestion would be to seek 1:1 trades involving games with similar values across the board when starting out in order to build up your rep, but that’s just a suggestion. How you feel coming out of a trade is what matters most at the end of the day.
+You can value games however you want, this isn’t here to put you down for however you choose to go forward with this knowledge. It’s simply here to make you aware of all of your options and the hidden values of your unwanted games. Some people value based solely on grey market prices and possibly h:w as well, however it may be unclear at to how many people use it to value their games, because only a minority of people include any information about their value system in their overview. A suggestion would be to seek 1:1 trades involving games with similar values across the board when starting out in order to build up your rep, but that’s just a suggestion. How you feel coming out of a trade is what matters most at the end of the day.
 
 ## Barter specific tips / things to look out for
 
@@ -91,7 +93,7 @@ Overviews are bios for other traders addressing their preferred conduct for trad
 
 After a completed trade it’s common courtesy to leave a positive review on your fellow trader’s [SteamTrades](https://www.steamtrades.com/) profile such as “+rep great trader". You can include a link to the completed trade if you’d like to, some people appreciate you leaving a +rep comment on their Steam profile as well*. To see what they expect you to do, just check "Next Step" on the offer page, after you complete it (this can be found right above the comments section).
 
-*Steam has banned/restricted people for use of key terms such as buying/selling
+*There are [reports](https://twitter.com/search?q=steam%20community%20ban&src=typed_query&f=top) of Steam banning / restricting people after using trade-related key terms
 
 ### Different game packages 
 
