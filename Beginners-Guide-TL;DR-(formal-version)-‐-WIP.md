@@ -70,4 +70,4 @@ The cancelled percentages are very low for both received and sent offers, which 
 Please keep in mind that resellers are more inclined to have a high count of sent offers, and a low acceptance rate, as their offers are solely oriented towards making a profit. A high value of completed trades does not imply that it's a good trader - once again. Resellers are the ones having most completed offers on the site, therefore it should be taken as a sign that you should investigate their profile a bit before accepting an offer from them.
 
 ## ••÷ Exercises ÷••
-TBD
+[Offer 1](https://barter.vg/u/98f9/o/5810343/?)
