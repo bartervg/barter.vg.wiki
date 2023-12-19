@@ -31,11 +31,11 @@ In case you encounter at least one of these collection indicators, you are highl
 * wishlist (custom) = the item was added to their collection manually from the Barter page (as opposed to "sync-api"); since resellers keep their profile private for obvious reasons, they usually have wishlist (custom) or wishlist (extra) tags
 
 ### Example:
-The user AsChMR is offering you Hazel Sky in exchange for [NARUTO TO BORUTO: SHINOBI STRIKER](https://barter.vg/i/75544/) and [The Dungeon Of Naheulbeuk: The Amulet Of Chaos](https://barter.vg/i/98953/).  
-From the offer you can see that AsChMR already has 2 tradables of NARUTO TO BORUTO: SHINOBI STRIKER in his collection, and he wants at least one more copy.  
-Similarly, AsChMR already has 3 tradables for The Dungeon Of Naheulbeuk: The Amulet Of Chaos, wants at least one more copy (wishlist (extra) and already has the game in his library.  
+The user 🦈 is offering you Hazel Sky in exchange for [NARUTO TO BORUTO: SHINOBI STRIKER](https://barter.vg/i/75544/) and [The Dungeon Of Naheulbeuk: The Amulet Of Chaos](https://barter.vg/i/98953/).  
+From the offer you can see that 🦈 already has 2 tradables of NARUTO TO BORUTO: SHINOBI STRIKER in his collection, and they want at least one more copy.  
+Similarly, 🦈 already has 3 tradables for The Dungeon Of Naheulbeuk: The Amulet Of Chaos, and wants at least one more copy (wishlist (extra)) while they already have the game in their library.  
 
-![](https://i.imgur.com/L4tUbgz.png)
+![](https://i.imgur.com/UusflhA.png)
 
 ### 🔼 HIGHLY RELEVANT: game tags
 
@@ -43,7 +43,7 @@ Games listed in an offer often have extra tags that can help you evaluate the of
 Please make sure to pay attention to them before accepting a trade.  
 Here are the most common ones that you can encounter:
 
-![](https://i.imgur.com/dJHFLsC.png)
+![](https://i.imgur.com/eABEtLz.png)
 
 * $0 = the game was given away for free at some point (usually a mass giveaway). Most of these games are valued lower than regular bundled games, but there are several exceptions that bring a substantial profit when sold on the grey market (example: [Dead by Daylight](https://barter.vg/i/19157/) is at the moment resold for more than $10 / copy). Resellers will try to convince you that "it was given away for free, thus it has no value".  
 * 🌐Region locked = some purchases receive keys that can be redeemed in certain regions. You might want to double check if the game offered is redeemable in your region before sending out your keys. Cooperate with the other trader in identifying the correct region locks (in most cases you can rely on the information provided by the SteamGifts threads associated to the source bundle).  
@@ -51,9 +51,9 @@ Here are the most common ones that you can encounter:
 * ⎚ = Purchase disabled / Delisted / Banned; these games cannot be purchased from the store any more, and there is a very limited amount of keys left, thus they are usually much more valuable than regular bundled games. When you see this tag, you are strongly advised to check the grey market prices for it, as resellers are always eager to acquire them, offering you in exchange low-value games, with the pretense that "cannot be bought any more, no one wants it". This is usually just a lie. 
 
 ### Example:
-The user Mentor 3 is offering 26 TF2 keys for [Poker Night at the Inventory](https://barter.vg/i/1438/).  
+The user 🦈 is offering 26 TF2 keys for [Poker Night at the Inventory](https://barter.vg/i/1438/).  
 Notice the "Purchase disabled" game tag applied on Poker Night at the Inventory. This should immediately trigger you to check its gg.deals value, to avoid accepting an unfair offer for it.  
-![](https://i.imgur.com/HPgLGhG.png)
+![](https://i.imgur.com/td1UMVU.png)
 
 ### 🔽 Other indicators, that are relevant only in certain circumstances:
 - [SteamTrades rep](https://github.com/bartervg/barter.vg/wiki/Ultimate-Beginners-Guide#steam--steamtrades-rep): Unfortunately, this value is not visible by default on the offer page, but you can click the SteamTrades icon ![](https://bartervg.com/imgs/ico/steamtrades.png) next to the other trader's profile. A negative reputation usually shows that you might have a bad experience when trading with that user. It's highly recommended to be careful when trading with such users.
@@ -65,10 +65,82 @@ Notice the "Purchase disabled" game tag applied on Poker Night at the Inventory.
 In this example, the user sent 47286 offers (indicating that they are persistently spamming all users with offers), of which 77% get declined (receiver consider this trader's offers not worth accepting = bad offers).  
 The acceptance percentage is only 16%, indicating that this user is very picky with what kind of offers they accept.
 The cancelled percentages are very low for both received and sent offers, which indicates that once accepted, the trader honors the agreement.
-![](https://i.imgur.com/Q01w3qs.png)
+![](https://i.imgur.com/yuMDJ8d.png)
 
 Please keep in mind that resellers are more inclined to have a high count of sent offers, and a low acceptance rate, as their offers are solely oriented towards making a profit. A high value of completed trades does not imply that it's a good trader - once again. Resellers are the ones having most completed offers on the site, therefore it should be taken as a sign that you should investigate their profile a bit before accepting an offer from them.
 
 ## ••÷ Exercises ÷••
-1. [Offer 1](https://barter.vg/u/98f9/o/5810343/?)
-2. Offers for https://barter.vg/i/1041/
+## Exercise 1
+Assume that:
+- You are interested in the games offered
+- The user 🦈 has a public profile, with ~250 games.
+- The user 🦈 has around 300 unique trades completed on Barter.
+
+Would you accept this offer?
+
+![](https://i.imgur.com/8yrasEm.png)
+
+Solution:
+
+<details> 
+  <summary>Solution (short answer) </summary>
+  The trade is strongly NOT in your favor. You are free to accept it if you really want the games offered, though be aware that your key will be resold for $10 profit and your game is much more rare and valuable than what's offered.
+</details>
+
+<details> 
+  <summary>Solution (long answer / steps) </summary>
+
+1. Notice that the user already has at least one copy in their tradables collection (the "tradable" tag next to their profile name under "High On Life"). This means that if they actually wanted to redeem it, they would have done so until now. It's unlikely that your key will be redeemed.  
+
+2. By checking the gg.deals pricing for each of these games, you'd notice some difference between the two sides of the offer: [Slay the Spire ~$8.51](https://gg.deals/game/slay-the-spire/#keyshops) + [Wizard of Legend ~$5.88](https://gg.deals/game/wizard-of-legend/#keyshops) for [High On Life ~24.33](https://gg.deals/game/high-on-life/#keyshops), or more specifically ~$9.94 in their favor.  
+
+3. You notice the wishlist (custom) tag, yet when you check 🦈's Steam profile you see that it's public. This means that they added the game to their wishlist directly on Barter, which is what resellers usually do as they like to fish for specific titles.  
+
+4. The user has 300 completed trades on Barter, so it inspires enough trust to trade with them. However, with an account that has less than 300 games, but more than 300 trades on Barter, it's pretty clear that they don't redeem the games they trade for. A quick inspection of the Steam profile will tell you if this is a throwaway account used only for carding, or if they have any kind of Steam activity (playtime, achievements earned, screenshots etc).  
+
+5. To reinforce the argument in the previous step, you can also check if they redeemed the games they received from their completed trades (offer history is public for anyone on Barter).
+
+6. The games offered are largely more common than yours. High On Life has 662 wishlists and has been bundled only once so far (in an [expensive Humble Bundle](https://barter.vg/bundle/6970/) ($30 for 6 games + 1 DLC)), while the games offers have largely more tradable counts (87 / 154 vs 22) and each of them have been bundled 3 times already, last time in a [rather popular bundle](https://barter.vg/bundle/6082/) ($40 for 86 Steam keys). 
+
+In conclusion, as there are several factors pointing out at them being a reseller, it's up to you to decide if it's worth paying extra for the games offered.
+The trade is strongly NOT in your favor. You are free to accept it if you really want the games offered, though be aware that your key will be resold for $10 profit and your game is much more rare and valuable than what's offered.
+</details>
+
+## Exercise 2
+Assume that:
+- You are interested in the game offered
+- The user 🦈 has a public profile, with ~250 games.
+- The user 🦈 has around 1500 unique trades completed on Barter.
+- The user 🦈 has around 11000 sent trades.
+- The user 🦈 has around 77% decline rate.
+
+Would you accept this offer?
+
+![](https://i.imgur.com/Ac4tFeo.png)
+
+Solution:
+
+<details> 
+  <summary>Solution (short answer) </summary>
+  There are several factors pointing out at them being a reseller and one that spams out unfair offers. It's strongly advised to not accept this trade because of the HUGE price difference between the two sides (~$19), and it's pretty probably they were just fishing for some considerable profit masked behind a somewhat balanced minimum gg.deals price.
+</details>
+
+<details> 
+  <summary>Solution (long answer / steps) </summary>
+
+1. The user has no collection indicators apart from wishlist (custom). This alone is not really enough to make a correct assessment, but this should already trigger you to check gg.deals pricing.
+
+2. By checking the *minimum* gg.deals pricing for each of these games, you find: [Age of Empires II: Definitive Edition ~$4.59](https://gg.deals/game/age-of-empires-ii-definitive-edition/#keyshops) and [Grand Theft Auto IV: Complete Edition ~$8.32](https://gg.deals/pack/grand-theft-auto-iv-complete-edition/#keyshops).
+
+3. The offer looks decent enough for it to be accepted as the difference between the two sides is perhaps negligible enough. OH WAIT!!! The minimum listing for Grand Theft Auto IV: Complete Edition belongs to the Rockstar Games Launcher entry, and not to an entry for a Steam key.
+
+4. Let's check the actual price for a Steam key, as that's what you would trade away. Scrolling down on the gg.deals page for Grand Theft Auto IV: Complete Edition until you reach DRM: Steam, you notice an entry for "Grand Theft Auto IV GTA Complete Edition EN Global **Steam Gift**" ~$22.88. Nope, this is not what you're looking for: this a gift between two Steam accounts, not a Steam key. Finally, if you scroll down a bit more you find "Grand Theft Auto IV (Complete Edition) Steam Key Global" \~$23.58. This is what your key will be sold as, if the sender is actually a reseller. The HUGE price difference (\~$19) is already a big warning sign.
+
+5. Looking to investigate further, you notice that the user 🦈 has around 1500 trades completed. Checking their Barter stats you see that this user sent out 11000 offers, which means that they like to spam out offers. However, are they good offers, or bad offers such as the one you received? The 77% decline rate of their offers shows you that the rest of the traders largely consider these offers not worthy to be accepted, so they are probably lowball offers.
+
+6. 1500 trades completed yet 250 games in their Steam account. That's a pretty solid proof that this user does not trade to redeem their keys (especially if most trades involves games and not marketable items).
+
+7. To reinforce the argument in the previous step, you can also check if they redeemed the games they received from their completed trades (offer history is public for anyone on Barter).
+
+In conclusion, as there are several factors pointing out at them being a reseller and one that spams out unfair offers. It's strongly advised to not accept this trade because of the HUGE price difference between the two sides (~$19), and it's pretty probably they were just fishing for some considerable profit masked behind a somewhat balanced minimum gg.deals price.
+</details>
