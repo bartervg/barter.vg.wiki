@@ -80,8 +80,6 @@ Would you accept this offer?
 
 ![](https://i.imgur.com/8yrasEm.png)
 
-Solution:
-
 <details> 
   <summary>Solution (short answer) </summary>
   The trade is strongly NOT in your favor. You are free to accept it if you really want the games offered, though be aware that your key will be resold for $10 profit and your game is much more rare and valuable than what's offered.
@@ -117,8 +115,6 @@ Assume that:
 Would you accept this offer?
 
 ![](https://i.imgur.com/Ac4tFeo.png)
-
-Solution:
 
 <details> 
   <summary>Solution (short answer) </summary>
