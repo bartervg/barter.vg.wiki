@@ -118,7 +118,7 @@ Would you accept this offer?
 
 <details> 
   <summary>Solution (short answer) </summary>
-  There are several factors pointing out at them being a reseller and one that spams out unfair offers. It's strongly advised to not accept this trade because of the HUGE price difference between the two sides (~$19), and it's pretty probably they were just fishing for some considerable profit masked behind a somewhat balanced minimum gg.deals price.
+  There are several factors pointing out at them being a reseller and one that spams out unfair offers. It's strongly advised to not accept this trade because of the HUGE price difference between the two sides (~$19), and it's pretty probably they were just fishing for some considerable profit masked behind a somewhat balanced minimum gg.deals price (which corresponds to the Rockstar Games Launcher entry, and not to the entry for a Steam key).
 </details>
 
 <details> 
@@ -138,5 +138,5 @@ Would you accept this offer?
 
 7. To reinforce the argument in the previous step, you can also check if they redeemed the games they received from their completed trades (offer history is public for anyone on Barter).
 
-In conclusion, as there are several factors pointing out at them being a reseller and one that spams out unfair offers. It's strongly advised to not accept this trade because of the HUGE price difference between the two sides (~$19), and it's pretty probably they were just fishing for some considerable profit masked behind a somewhat balanced minimum gg.deals price.
+In conclusion, as there are several factors pointing out at them being a reseller and one that spams out unfair offers. It's strongly advised to not accept this trade because of the HUGE price difference between the two sides (~$19), and it's pretty probably they were just fishing for some considerable profit masked behind a somewhat balanced minimum gg.deals price (which corresponds to the Rockstar Games Launcher entry, and not to the entry for a Steam key).
 </details>
