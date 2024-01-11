@@ -19,6 +19,8 @@ In some cases, traders additionally take into consideration:
 - whether the game drops trading cards, and if so, their marketable value
 - store price or discount history - rather irrelevant though, considering that most tradable come from bundles, thus their actual value does not depend on the story price any more
 
+Please keep in mind that the value of a game changes over time, depending on various factors (bundle counts, ownership / tradable counts, being featured in mass giveaways, being delisted, etc.).
+
 ## ••÷ What to look out for before accepting a trade: ÷••
 ### 🔼 HIGHLY RELEVANT: collection indicators for the other trader  
 
