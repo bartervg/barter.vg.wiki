@@ -6,4 +6,4 @@
 * Re-sending a mediator-declined offer can also be considered an intentional offense or harassment of the other party.
 * The offer comments, forum, Discord and private chat with trade partners were all not invented for users to practice slurs. Like anywhere else, the unwillingness to stay civil can lead to expulsion.
 
-Note: This ruleset is subject to change.
+We designed these rules to help protect users from abusive offers. As new threats appear, we will update these rules to respond.
