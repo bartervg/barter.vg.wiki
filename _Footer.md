@@ -1,3 +1,4 @@
+ * [A Guide On How To Evaluate Your Offers](https://github.com/bartervg/barter.vg/wiki/A-Guide-On-How-To-Evaluate-Your-Offers)
  * [Ultimate Beginners Guide](https://github.com/bartervg/barter.vg/wiki/Ultimate-Beginners-Guide)
  * [Beginners Guide TL;DR version](https://github.com/bartervg/barter.vg/wiki/Beginners-Guide-TL;DR-version)
  * [Extensive FAQ](https://github.com/bartervg/barter.vg/wiki/Extensive-FAQ)
