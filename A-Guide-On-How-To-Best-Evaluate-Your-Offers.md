@@ -1,5 +1,3 @@
-## Beginners Guide TL;DR
-
 ## ••÷ Common trading etiquette ÷••
 - It's customary for accounts that are new on Barter.vg or for those that have few completed trade offers to send their keys first.
 - Keys are to be exchanged only through Steam chat (or in agreed-upon circumstances, on Discord). Offer comments are public, therefore pasting the keys there might result in someone else redeeming them.
