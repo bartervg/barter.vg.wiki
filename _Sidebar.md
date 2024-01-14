@@ -1,4 +1,9 @@
 # [Trading Rules And Restrictions](https://github.com/bartervg/barter.vg/wiki/Trading-Rules-And-Restrictions)
+# A Guide On How To Evaluate Your Offers
+  * [Common trading etiquette](https://github.com/bartervg/barter.vg/wiki/A-Guide-On-How-To-Evaluate-Your-Offers#-common-trading-etiquette-)
+  * [How to value your games](https://github.com/bartervg/barter.vg/wiki/A-Guide-On-How-To-Evaluate-Your-Offers#-common-trading-etiquette-)
+  * [What to look out for before accepting a trade](https://github.com/bartervg/barter.vg/wiki/A-Guide-On-How-To-Evaluate-Your-Offers#-what-to-look-out-for-before-accepting-a-trade-)
+  * [Exercises](https://github.com/bartervg/barter.vg/wiki/A-Guide-On-How-To-Evaluate-Your-Offers#-exercises-)
 # Ultimate Beginners Guide
   * [Ultimate Beginners Guide](/bartervg/barter.vg/wiki/Ultimate-Beginners-Guide)
     * [Have:Want (h:w) or Tradable:Wishlist (t:w) ratio](https://github.com/bartervg/barter.vg/wiki/Ultimate-Beginners-Guide#havewant-hw-or-tradablewishlist-tw-ratio)
