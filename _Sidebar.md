@@ -1,3 +1,4 @@
+# [Trading Rules And Restrictions](https://github.com/bartervg/barter.vg/wiki/Trading-Rules-And-Restrictions)
 # Ultimate Beginners Guide
   * [Ultimate Beginners Guide](/bartervg/barter.vg/wiki/Ultimate-Beginners-Guide)
     * [Have:Want (h:w) or Tradable:Wishlist (t:w) ratio](https://github.com/bartervg/barter.vg/wiki/Ultimate-Beginners-Guide#havewant-hw-or-tradablewishlist-tw-ratio)
