@@ -222,7 +222,7 @@ Augmented Steam is a highly recommended addon available for Edge, Chrome, and Fi
 
 Enhanced Barter is a highly recommended userscript applied easily through the [Tampermonkey](https://www.tampermonkey.net/) add-on. It adds a ![gg.deals icon](https://bartervg.com/imgs/ico/gg.png) gg.deals icon next to every game on the offer's page. By clicking on this you can easily see the lowest grey market value for the games in a trade without having to leave Barter (the price on the left is the current lowest official sale price, and the right one reflects the current lowest grey market price). It also has comprehensive library sync (DLC support), automated trading, selection inversion, new filter options, and many more features.
 
-[Barter.vg Discord](https://discord.gg/9tAeKEy) 
+[Barter.vg Discord](https://discord.gg/barter-329829406153375755) 
 
 The Barter.vg Discord is welcome to anybody and will happily help beginners with trading advice, support, additional information for identifying bad trades and actively discuss new bundles. You can also opt-in to receive notifications about new offers or when another trader adds to their tradables an item that you follow.
 
