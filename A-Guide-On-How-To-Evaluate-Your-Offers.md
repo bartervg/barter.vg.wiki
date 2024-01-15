@@ -2,7 +2,7 @@
 - It's customary for accounts that are new on Barter.vg or for those that have few completed trade offers to send their keys first.
 - Keys are to be exchanged only through Steam chat (or in agreed-upon circumstances, on Discord). Offer comments are public, therefore pasting the keys there might result in someone else redeeming them.
 - Aim to make contact with the other trader first, before sending them your keys. A short greeting message and asking for consent that the other party is still willing to do the trade and available to do so can help you avoid cases in which you'd reveal your keys without receiving anything in return.
-- Always make sure that the exchange involves keys redeemable in the region of the other trader. When you are unsure about this, discuss it with them first or ask for assistance on [Barter.vg's Discord server](https://discord.gg/z2ycvcTD). Checking the SteamGifts topic associated with the bundle that the game was featured in will also help you understand region locks better (keep in mind that Humble Bundle region lock notifications are misleading).
+- Always make sure that the exchange involves keys redeemable in the region of the other trader. When you are unsure about this, discuss it with them first or ask for assistance on [Barter.vg's Discord server](https://discord.gg/barter-329829406153375755). Checking the SteamGifts topic associated with the bundle that the game was featured in will also help you understand region locks better (keep in mind that Humble Bundle region lock notifications are misleading).
 - Allow the other trader a few days to respond to your offer, once accepted. Some people check their offer status only once every few days.
 
 ## ••÷ How to value your games ÷••
