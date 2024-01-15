@@ -7,6 +7,6 @@
  * [Common Barter tags and symbols](https://github.com/bartervg/barter.vg/wiki/Common-Barter-tags-and-symbols)
  * [Tips & Tricks](https://github.com/bartervg/barter.vg/wiki/Tips-&-Tricks)
  * [Steam Group](https://steamcommunity.com/groups/bartervg)
- * [Discord](https://discord.gg/9tAeKEy)
+ * [Discord](https://discord.gg/barter-329829406153375755)
  * [FAQ](https://barter.vg/#faq)
  * [Contact](https://barter.vg/#contact)
